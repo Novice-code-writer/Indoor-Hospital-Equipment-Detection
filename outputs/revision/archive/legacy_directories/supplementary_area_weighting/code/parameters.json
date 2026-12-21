@@ -1,0 +1,16 @@
+{
+  "paired_seeds": [17, 29, 42, 67, 101],
+  "epochs": 100,
+  "train_counts": [1200, 600],
+  "validation_counts": [450, 225],
+  "test_counts": [600, 300],
+  "batch_size": 64,
+  "learning_rate": 0.025,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "area_gain": 1.0,
+  "difficulty_gamma": 2.0,
+  "probe_positive": 192,
+  "probe_background": 96,
+  "gradient_epochs": [1, 10, 25, 50, 75, 100]
+}

@@ -1,0 +1,4 @@
+/outputs/revision/records/
+__pycache__/
+*.pyc
+*.pyo

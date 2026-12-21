@@ -1,0 +1,3 @@
+-r requirements-revision.txt
+matplotlib==3.9.2
+pillow==10.4.0

@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "processed_frames": 2697,
+  "cross_class_id_errors": 0,
+  "video_checks": [
+    {
+      "path": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\openrobocare_tracking\\functional_tracking_20261020\\C01_OT10_Task9\\detection_only.mp4",
+      "frames": 899,
+      "fps": 29.97
+    },
+    {
+      "path": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\openrobocare_tracking\\functional_tracking_20261020\\C01_OT10_Task9\\tracking_ids.mp4",
+      "frames": 899,
+      "fps": 29.97
+    },
+    {
+      "path": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\openrobocare_tracking\\functional_tracking_20261020\\C01_OT10_Task9\\region_overlay.mp4",
+      "frames": 899,
+      "fps": 29.97
+    },
+    {
+      "path": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\openrobocare_tracking\\functional_tracking_20261020\\C02_OT11_Task15\\detection_only.mp4",
+      "frames": 899,
+      "fps": 29.97
+    },
+    {
+      "path": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\openrobocare_tracking\\functional_tracking_20261020\\C02_OT11_Task15\\tracking_ids.mp4",
+      "frames": 899,
+      "fps": 29.97
+    },
+    {
+      "path": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\openrobocare_tracking\\functional_tracking_20261020\\C02_OT11_Task15\\region_overlay.mp4",
+      "frames": 899,
+      "fps": 29.97
+    },
+    {
+      "path": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\openrobocare_tracking\\functional_tracking_20261020\\C03_OT13_Task15\\detection_only.mp4",
+      "frames": 899,
+      "fps": 29.97
+    },
+    {
+      "path": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\openrobocare_tracking\\functional_tracking_20261020\\C03_OT13_Task15\\tracking_ids.mp4",
+      "frames": 899,
+      "fps": 29.97
+    },
+    {
+      "path": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\openrobocare_tracking\\functional_tracking_20261020\\C03_OT13_Task15\\region_overlay.mp4",
+      "frames": 899,
+      "fps": 29.97
+    }
+  ],
+  "active_rows": 1046,
+  "lost_rows": 0,
+  "protected_source_hashes_unchanged": true,
+  "GT_identity_metrics_computed": false,
+  "event_human_confirmation": "pending"
+}

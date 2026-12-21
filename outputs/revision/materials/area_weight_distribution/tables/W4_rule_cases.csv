@@ -1,0 +1,6 @@
+﻿condition,areas,weights
+single,0.001,1.0
+equal_area,0.001;0.001,1.0;1.0
+mixed_small,0.001;0.002,1.3331112591605596;1.0
+mixed_large,0.001;0.1,1.980178610324548;1.0
+empty,,

@@ -1,0 +1,47 @@
+{
+  "status": "design_only",
+  "architecture": "HospitalDetectionModel(stage='A4')",
+  "primary_variants": ["A4-U", "A4-A", "A4-AD"],
+  "variant_rules": {"A4-U": "uniform", "A4-A": "area", "A4-AD": "area_difficulty"},
+  "paired_seeds": [17, 29, 42, 67, 101],
+  "source_model": "experiments/scripts/hospital_models.py",
+  "source_training_list": "experiments/data/hospital58_half_seed42/train.txt",
+  "source_dataset": "experiments/data/hospital58_clean/data.yaml",
+  "pretrained": "experiments/weights/yolov8n.pt",
+  "training": {
+    "epochs": 100, "batch": 1, "imgsz": 640, "amp": false,
+    "optimizer": "SGD", "lr0": 0.01, "lrf": 0.01, "momentum": 0.937,
+    "weight_decay": 0.0005, "warmup_epochs": 3.0, "cos_lr": true,
+    "workers": 0, "nbs": 64, "close_mosaic": 10,
+    "mosaic": 1.0, "mixup": 0.0, "copy_paste": 0.0,
+    "hsv_h": 0.015, "hsv_s": 0.7, "hsv_v": 0.4,
+    "translate": 0.1, "scale": 0.5, "fliplr": 0.5,
+    "box": 7.5, "cls": 0.5, "dfl": 1.5, "patience": 0
+  },
+  "weighting": {
+    "lambda": 1.0, "epsilon": 0.000001, "gamma": 2.0,
+    "classification_fraction": 0.5,
+    "classification_difficulty": "max(abs(p_true-q_true), max(p_other_classes))",
+    "localization_difficulty": "1-IoU",
+    "aggregation": "mean over foreground locations assigned to each GT",
+    "detach_difficulty": true,
+    "background_weight": 1.0,
+    "denominator": "max(sum(unweighted target_scores),1)"
+  },
+  "selection": "0.1*validation_mAP50 + 0.9*validation_mAP50_95; earliest tie",
+  "evaluation": {"imgsz": 640, "batch": 1, "half": false, "conf": 0.001, "iou": 0.7, "max_det": 300, "augment": false},
+  "gradient": {
+    "probe_images": 32, "probe_source": "training split only",
+    "augment": false, "batch": 1, "reference_variant": "A4-U",
+    "reference_epoch": 50, "trajectory_epochs": [10, 50, 100],
+    "parameter_scope": "all trainable A4 parameters",
+    "easy": {"maximum_mean_classification_difficulty": 0.1, "minimum_mean_iou": 0.75},
+    "hard": {"minimum_mean_classification_difficulty": 0.3, "maximum_mean_iou_exclusive": 0.5},
+    "groups": ["small_easy", "small_hard", "small_intermediate", "other_foreground", "reference_unassigned", "background"],
+    "unassigned_gt": "report separately; zero foreground gradient; keep its fixed reference group",
+    "fixed_checkpoint_diagnostic_variants": ["uniform", "area", "area_difficulty", "area_matched"],
+    "area_matched_scope": "diagnostic only; equal mean added foreground weight at the same checkpoint"
+  },
+  "small_relative_area_maximum": 0.01,
+  "evidence_gate": ["identical per-seed initial tensors and buffers", "identical dataset hashes and training settings", "A4-A matches original loss numerically", "A4-U matches original loss with lambda=0", "no foreground and no GT cases finite", "gradient group decomposition reconciles native total loss", "full 100 epochs and validation-only checkpoint selection", "held-out evaluation and gradient records present"]
+}

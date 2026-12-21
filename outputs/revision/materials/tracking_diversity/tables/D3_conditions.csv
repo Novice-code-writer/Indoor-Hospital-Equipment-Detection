@@ -1,0 +1,13 @@
+﻿sequence,condition,geometry_variant,frames,fps,GT_detections,GT_tracks,motion,bed_base_width,wheelchair_base_width,disappearance_frames,reentry_gap_frames,physical_equipment_id,background_source
+D01,translation,0,180,15,360,2,linear,126.0,74.0,10,35,unavailable,none: geometry-only input
+D02,scale_variation,0,180,15,360,2,linear,126.0,74.0,10,35,unavailable,none: geometry-only input
+D03,partial_occlusion,0,180,15,360,2,linear,126.0,74.0,10,35,unavailable,none: geometry-only input
+D04,short_disappearance,0,180,15,350,2,linear,126.0,74.0,10,35,unavailable,none: geometry-only input
+D05,re_entry,0,180,15,325,2,linear,126.0,74.0,10,35,unavailable,none: geometry-only input
+D06,same_class_crossing,0,180,15,360,2,linear,126.0,74.0,10,35,unavailable,none: geometry-only input
+D07,translation,1,180,15,360,2,smoothstep,151.2,88.8,20,45,unavailable,none: geometry-only input
+D08,scale_variation,1,180,15,360,2,smoothstep,151.2,88.8,20,45,unavailable,none: geometry-only input
+D09,partial_occlusion,1,180,15,360,2,smoothstep,151.2,88.8,20,45,unavailable,none: geometry-only input
+D10,short_disappearance,1,180,15,340,2,smoothstep,151.2,88.8,20,45,unavailable,none: geometry-only input
+D11,re_entry,1,180,15,315,2,smoothstep,151.2,88.8,20,45,unavailable,none: geometry-only input
+D12,same_class_crossing,1,180,15,360,2,smoothstep,151.2,88.8,20,45,unavailable,none: geometry-only input

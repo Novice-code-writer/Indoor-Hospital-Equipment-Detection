@@ -1,0 +1,18 @@
+﻿Boundary set,Axis,Offset (px),Relabeled observations,Valid-return changes,Consecutive changes,Gap-spanning changes
+Original,None,0,0,90,83,7
+Internal,x,-10,0,90,83,7
+Internal,x,-5,0,90,83,7
+Internal,x,5,0,90,83,7
+Internal,x,10,0,90,83,7
+Internal,y,-10,0,90,83,7
+Internal,y,-5,0,90,83,7
+Internal,y,5,0,90,83,7
+Internal,y,10,0,90,83,7
+All edges,x,-10,0,90,83,7
+All edges,x,-5,0,90,83,7
+All edges,x,5,0,90,83,7
+All edges,x,10,0,90,83,7
+All edges,y,-10,2499,10,10,0
+All edges,y,-5,2465,17,15,2
+All edges,y,5,456,0,0,0
+All edges,y,10,456,0,0,0

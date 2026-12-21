@@ -1,0 +1,16 @@
+﻿Class,Scale,GT,B0-full,A2,A4
+Hospital bed,Small,7,14.29,14.29,14.29
+Hospital bed,Medium,26,38.46,15.38,26.92
+Hospital bed,Large,134,81.34,83.58,82.09
+Bedside monitor,Small,154,62.99,62.99,75.97
+Bedside monitor,Medium,85,72.94,74.12,75.29
+Bedside monitor,Large,20,65.00,55.00,55.00
+Infusion pump,Small,20,45.00,35.00,55.00
+Infusion pump,Medium,13,69.23,61.54,69.23
+Infusion pump,Large,2,50.00,0.00,0.00
+Ventilator,Small,2,0.00,0.00,0.00
+Ventilator,Medium,13,46.15,30.77,23.08
+Ventilator,Large,25,44.00,16.00,12.00
+Wheelchair,Small,0,N/A,N/A,N/A
+Wheelchair,Medium,1,100.00,0.00,0.00
+Wheelchair,Large,2,50.00,0.00,0.00

@@ -1,0 +1,7 @@
+﻿sequence,condition,frames,fps,GT_detections,GT_tracks,equipment_sources,background_source
+H01,translation,180,15,360,2,image_1456_jpg.rf.77f8877c5e00e521414a62ed7a918212.jpg;image_2022_jpg.rf.8a9810b2f963d798e18b4676561d015a.jpg,image_1686_jpg.rf.5c4c5a4d6431028c7627db83fd877ac7.jpg
+H02,scale_variation,180,15,360,2,image_2857_jpg.rf.50b0c0bf341aeffecbd165e3f191114d.jpg;image_2022_jpg.rf.8a9810b2f963d798e18b4676561d015a.jpg,image_1686_jpg.rf.5c4c5a4d6431028c7627db83fd877ac7.jpg
+H03,partial_occlusion,180,15,360,2,image_3431_jpg.rf.5ac37db5f1880cf7496f1e4c047e1eef.jpg;image_2022_jpg.rf.8a9810b2f963d798e18b4676561d015a.jpg,image_1686_jpg.rf.5c4c5a4d6431028c7627db83fd877ac7.jpg
+H04,short_disappearance,180,15,350,2,image_1456_jpg.rf.77f8877c5e00e521414a62ed7a918212.jpg;image_2022_jpg.rf.8a9810b2f963d798e18b4676561d015a.jpg,image_1686_jpg.rf.5c4c5a4d6431028c7627db83fd877ac7.jpg
+H05,re_entry,180,15,325,2,image_2857_jpg.rf.50b0c0bf341aeffecbd165e3f191114d.jpg;image_2022_jpg.rf.8a9810b2f963d798e18b4676561d015a.jpg,image_1686_jpg.rf.5c4c5a4d6431028c7627db83fd877ac7.jpg
+H06,same_class_crossing,180,15,360,2,image_3431_jpg.rf.5ac37db5f1880cf7496f1e4c047e1eef.jpg;image_1456_jpg.rf.77f8877c5e00e521414a62ed7a918212.jpg,image_1686_jpg.rf.5c4c5a4d6431028c7627db83fd877ac7.jpg

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "time": "2026-10-26T15:24:39.936041+08:00",
+  "requested_files": {
+    "experiment_audit_current.md": "6343c2fe64330cf50228cc7a475fa46a452d5f28f173ba6133e9f6b0a1695f5b",
+    "detection_three_stage_comparison.csv": "2c77893c95d3d63aadae467213d4c534076bd76349e158c20d1137cc60042f0e",
+    "detection_three_stage_comparison.md": "41d14e6330b8d714cfe9ca1c1014e2ad95514467d1960a92233c2abdc0f2935f",
+    "detector_result_interpretation.md": "6c5b9ae53c703849c1c9ee880b5015ed3ec708c5c43cad145148d763c1d9c017",
+    "controlled_tracking_protocol.md": "eba4a3eda00519aba844c36ea77107272ed6bc7b132affbfb09d9018db20026c",
+    "controlled_tracking_gt.csv": "2e935cc4052c95e4497a5ece7b9861a9d4fb061126b8f3039470a831ab838e7a",
+    "controlled_tracking_oracle_results.csv": "cffaa731c4d3ececde3ff5cbfbc01dbbf35d7168c3517d0ded9e90524f0fe32b",
+    "controlled_tracking_e2e_results.csv": "5f617264608da062023ec330c7bffb33905f186114bf156bd7d46f828e82f5b0",
+    "controlled_tracking_report.md": "e29066b51b04e283d311fdadb209da0125aeda9d695c52a3b9a41b7c44bdf03a",
+    "openrobocare_final_report.md": "488cae2f008f4d60e91184de04db9c02d9207aa0f6f41339fed1d4360b936600",
+    "deployment_speed_accuracy_tradeoff.csv": "918c50a41af6161bab9b54f579db5dede1a5f1874615ed12d570030eea28159d",
+    "deployment_runtime_report.md": "f54c39b134b86151361393508083c64762f5c6adf7ee1b60adf73cddc2f2b416",
+    "chapter3_rewrite_plan.md": "061aef28ee474a9cd947259d7369ea046f29149c7194603955cfad372363a373",
+    "chapter4_rewrite_plan.md": "e06c9c48f1f4b44070eae99045ade62358d073c0de983fab71514d6922606a96",
+    "final_evidence_matrix.md": "2dddf18ee7bccdab403d104cf1b9d05c8e7c91f2209dbf5955c38c8b8115922f"
+  },
+  "new_training_runs": 0,
+  "new_Test_evaluations": 0,
+  "controlled_frames": 1080,
+  "new_deployment_configurations": 3,
+  "new_full_Validation_evaluations": 3,
+  "original_paper_unchanged": true
+}

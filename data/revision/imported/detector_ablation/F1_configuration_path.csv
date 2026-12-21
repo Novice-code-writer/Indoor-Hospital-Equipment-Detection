@@ -1,0 +1,6 @@
+﻿configuration,label,P2,fusion,attention,area_loss
+F0,B0-full structure,0,0,0,0
+F1,P2-only structure,1,0,0,0
+F2,A2 structure,1,1,0,0
+F3,A2 + attention structure,1,1,1,0
+F4,A4 structure,1,1,1,1

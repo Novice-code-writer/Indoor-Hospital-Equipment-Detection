@@ -1,0 +1,8 @@
+{
+  "accepted_clips": [],
+  "reviewer": "assistant_visual_review",
+  "human_confirmation": "not claimed",
+  "reviewed": "all six smoke contact sheets and original selected-window sheets",
+  "reason": "no wheelchair track; duplicate/overlapping bed predictions and unverified region jumps; no full inference authorized by gate",
+  "created_at": "2026-10-20T15:00:00.335763+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "previous_results_unchanged": true,
+  "frozen_regions_unchanged": true,
+  "frozen_selection_unchanged": true,
+  "camera2_videos_screened": 6,
+  "smoke_unique_frames": 1200,
+  "GT_metrics_computed": false,
+  "full_clips": 0,
+  "cuda_measured": true,
+  "user_region_confirmation": "pending",
+  "real_device_motion_confirmed": false
+}

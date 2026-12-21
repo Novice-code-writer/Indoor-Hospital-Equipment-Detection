@@ -1,0 +1,4 @@
+﻿left,right,lost_GT_matches,gained_GT_matches,retained_GT_matches
+saved_candidates,tracker_score_eligible,0,0,629
+tracker_score_eligible,updated_or_initialized_states,453,0,176
+updated_or_initialized_states,returned_confirmed_tracks,3,0,173

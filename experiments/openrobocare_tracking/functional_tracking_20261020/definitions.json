@@ -1,0 +1,10 @@
+{
+  "class_id": "normalized output 0 bed / 1 wheelchair; model IDs 21/55 in model_identity.json",
+  "lost_boxes": "Kalman state predictions, not observations; excluded from regions/dwell/lengths",
+  "continuity_ratio": "sum returned tracked frame counts / sum first-to-last tracked spans; no GT accuracy",
+  "longest_detection_gap": "max missing returned tracked frames within same predicted ID; excludes boundary gaps, not raw detector miss rate",
+  "dwell": "observed tracked frames / original FPS; gaps never filled; no claims about true occupancy",
+  "region_switch": "change between consecutive available predictions for same ID, including gaps; not verified real transition",
+  "track_id": "prediction namespace, not physical asset ID or manual annotation ID",
+  "runtime": "CPU synchronous; three visualization encoders included; CSV serialization after loop excluded"
+}

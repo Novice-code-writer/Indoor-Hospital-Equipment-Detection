@@ -1,0 +1,13 @@
+﻿clip_id,class_id,track_id,region,current_region,stay_frames,stay_seconds,region_switch_count,first_enter_time,last_leave_time,departure_censored
+11-1-9_2_rgb,0,1000001,Bed Zone,Bed Zone,10,0.66711140760507,2,1.400933955970647,,True
+11-1-9_2_rgb,0,1000001,Wheelchair Zone,Bed Zone,0,0.0,2,,,True
+11-1-9_2_rgb,0,1000001,Transfer Zone,Bed Zone,0,0.0,2,,,True
+11-1-9_2_rgb,0,1000001,Outside,Bed Zone,2,0.133422281521014,2,1.601067378252168,1.734489659773182,False
+11-1-9_2_rgb,0,1000003,Bed Zone,Bed Zone,36,2.401601067378252,0,7.871914609739826,,True
+11-1-9_2_rgb,0,1000003,Wheelchair Zone,Bed Zone,0,0.0,0,,,True
+11-1-9_2_rgb,0,1000003,Transfer Zone,Bed Zone,0,0.0,0,,,True
+11-1-9_2_rgb,0,1000003,Outside,Bed Zone,0,0.0,0,,,True
+11-1-9_2_rgb,0,1000006,Bed Zone,Bed Zone,5,0.333555703802535,0,9.80653769179453,,True
+11-1-9_2_rgb,0,1000006,Wheelchair Zone,Bed Zone,0,0.0,0,,,True
+11-1-9_2_rgb,0,1000006,Transfer Zone,Bed Zone,0,0.0,0,,,True
+11-1-9_2_rgb,0,1000006,Outside,Bed Zone,0,0.0,0,,,True

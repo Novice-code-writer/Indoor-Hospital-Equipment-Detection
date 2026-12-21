@@ -1,0 +1,320 @@
+{
+  "out": "E:\\工作\\返稿\\基于改进YoLOv8的医院室内设备检测与实时资产定位遍踪\\翟博明 图表",
+  "tables": [
+    {
+      "n": 24,
+      "title": "Table 24. Computational Resource Budgets",
+      "filename": "Table 24.xlsx",
+      "panels": [
+        {
+          "label": "",
+          "headers": [
+            "Configuration",
+            "Parameters (M)",
+            "Compute (GFLOPs)",
+            "FP32 weights (MiB)",
+            "FP16 weights (MiB)"
+          ],
+          "rows": [
+            [
+              "B0-full",
+              3.2,
+              8.6,
+              12.20703125,
+              6.103515625
+            ],
+            [
+              "A2",
+              3.65,
+              16.2,
+              13.92364501953125,
+              6.961822509765625
+            ],
+            [
+              "A4",
+              3.67,
+              16.32,
+              13.99993896484375,
+              6.999969482421875
+            ]
+          ],
+          "notes": [
+            "Input: 640 × 640; 58 output classes; batch size: 1. One multiply–accumulate counts as two floating-point operations. Weight storage excludes activations and runtime allocations."
+          ],
+          "formats": [
+            "@",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "title": "Table 25. Tracking across Six Additional Video Conditions",
+      "filename": "Table 25.xlsx",
+      "panels": [
+        {
+          "label": "A. Pooled comparison",
+          "headers": [
+            "Input profile",
+            "Visible GT",
+            "Matched GT",
+            "FP",
+            "FN",
+            "IDF1 (%)",
+            "HOTA (%)",
+            "Strict region (%)"
+          ],
+          "rows": [
+            [
+              "B0-full",
+              2104,
+              1099,
+              2,
+              1005,
+              67.20748829953197,
+              43.684610052109925,
+              51.09315589353612
+            ],
+            [
+              "A2",
+              2104,
+              975,
+              3,
+              1129,
+              60.15574302401038,
+              39.34726899900914,
+              45.342205323193916
+            ],
+            [
+              "A4",
+              2104,
+              738,
+              3,
+              1366,
+              45.41300527240773,
+              29.36035270771726,
+              34.4106463878327
+            ]
+          ],
+          "notes": [
+            "Six sequences; 180 frames per sequence; 15 frames per second; 640 × 480 pixels; two identities per sequence. Matching uses the archived class-aware IoU protocol."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "B. A4 by condition",
+          "headers": [
+            "Condition",
+            "Visible GT",
+            "IDF1 (%)",
+            "HOTA (%)",
+            "Strict region (%)",
+            "Full-GT MAE (s)"
+          ],
+          "rows": [
+            [
+              "translation",
+              360,
+              48.21802935010482,
+              34.50652272046583,
+              31.666666666666664,
+              2.7222222222222228
+            ],
+            [
+              "scale_change",
+              360,
+              33.064516129032256,
+              25.192921082888965,
+              36.666666666666664,
+              3.077777777777778
+            ],
+            [
+              "crossing",
+              360,
+              51.42857142857142,
+              31.291710527325417,
+              34.72222222222222,
+              2.5999999999999996
+            ],
+            [
+              "occlusion",
+              332,
+              48.9977728285078,
+              29.683931847039073,
+              35.24096385542169,
+              2.777777777777778
+            ],
+            [
+              "boundary_motion",
+              360,
+              49.68684759916493,
+              28.292687707519164,
+              31.944444444444443,
+              2.6777777777777776
+            ],
+            [
+              "intermittent_visibility",
+              332,
+              41.409691629955944,
+              25.740983857194504,
+              36.44578313253012,
+              2.9555555555555557
+            ]
+          ],
+          "notes": [
+            "Strict region accuracy uses all visible GT observations. Full-GT dwell errors include the latent presence intervals; the two denominators are retained separately."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "C. Region events and dwell time",
+          "headers": [
+            "Input profile",
+            "GT events",
+            "Recovered events",
+            "Predicted events",
+            "Event recall (%)",
+            "Full-GT MAE (s)",
+            "Visible-GT MAE (s)"
+          ],
+          "rows": [
+            [
+              "B0-full",
+              24,
+              8,
+              18,
+              33.33333333333333,
+              2.0018518518518515,
+              1.8981481481481484
+            ],
+            [
+              "A2",
+              24,
+              6,
+              9,
+              25.0,
+              2.2777777777777777,
+              2.174074074074074
+            ],
+            [
+              "A4",
+              24,
+              4,
+              8,
+              16.666666666666664,
+              2.8018518518518523,
+              2.698148148148148
+            ]
+          ],
+          "notes": [
+            "Region events require consecutive observed frames. Full-GT and Visible-GT dwell errors use 36 identity-region pairs; zero-observation reference errors are 4.000 s and 3.896 s, respectively."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "title": "Table 26. Tracking Sensitivity to Score and Coordinate Perturbations",
+      "filename": "Table 26.xlsx",
+      "panels": [
+        {
+          "label": "",
+          "headers": [
+            "Perturbation",
+            "Score offset",
+            "XY offset (px)",
+            "Δ IDF1 (pp)",
+            "Δ HOTA (pp)",
+            "Δ FP",
+            "Δ FN",
+            "Δ Strict region (pp)"
+          ],
+          "rows": [
+            [
+              "Lower score",
+              -0.005,
+              0.0,
+              0.005839381085495532,
+              -0.0005521202087130916,
+              -1,
+              0,
+              0.0
+            ],
+            [
+              "Higher score",
+              0.005,
+              0.0,
+              0.07476680234348976,
+              0.16165393615099077,
+              1,
+              -1,
+              0.047281323877068626
+            ],
+            [
+              "Box offset",
+              0.0,
+              0.25,
+              0.0,
+              -0.007519433479696858,
+              0,
+              0,
+              -0.047281323877068626
+            ],
+            [
+              "Combined",
+              -0.005,
+              0.25,
+              0.005839381085495532,
+              -0.008072160215920832,
+              -1,
+              0,
+              -0.047281323877068626
+            ]
+          ],
+          "notes": [
+            "Differences are perturbed output minus archived A4 output. Six controlled sequences; 2,115 visible GT observations. Tracker thresholds and region definitions remain fixed. XY offset applies equally to x and y."
+          ],
+          "formats": [
+            "@",
+            "0.000",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0",
+            "0",
+            "0.00"
+          ]
+        }
+      ]
+    }
+  ]
+}

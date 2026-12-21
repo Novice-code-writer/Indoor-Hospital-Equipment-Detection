@@ -1,0 +1,9 @@
+﻿clip_id,class_id,class_name,track_id,region,current_region,stay_frames,stay_seconds,region_switch_count,first_enter_time,last_leave_time,last_observed_time,leave_status
+C02_OT11_Task15,0,hospital_bed,1000001,Bed Zone,Bed Zone,883,29.4627961294628,0,0.5338672005338673,,29.9632966299633,right-censored: no continuous observed exit
+C03_OT13_Task15,0,hospital_bed,1000001,Bed Zone,Bed Zone,163,5.4387721054387725,0,24.557891224557892,,29.9632966299633,right-censored: no continuous observed exit
+C02_OT11_Task15,0,hospital_bed,1000001,Wheelchair Zone,Bed Zone,0,0,0,,,,never observed in region
+C02_OT11_Task15,0,hospital_bed,1000001,Transfer Zone,Bed Zone,0,0,0,,,,never observed in region
+C02_OT11_Task15,0,hospital_bed,1000001,Outside,Bed Zone,0,0,0,,,,never observed in region
+C03_OT13_Task15,0,hospital_bed,1000001,Wheelchair Zone,Bed Zone,0,0,0,,,,never observed in region
+C03_OT13_Task15,0,hospital_bed,1000001,Transfer Zone,Bed Zone,0,0,0,,,,never observed in region
+C03_OT13_Task15,0,hospital_bed,1000001,Outside,Bed Zone,0,0,0,,,,never observed in region

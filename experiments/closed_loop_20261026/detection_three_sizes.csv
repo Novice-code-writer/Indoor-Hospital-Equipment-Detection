@@ -1,0 +1,109 @@
+﻿model,split,class_id,category,size_group,GT,TP,FN,recall_conf025_iou050,scale_label
+B0_half,val,21,Hospital bed,<=1%,13,5,8,0.38461538461538464,Small
+B0_half,val,21,Hospital bed,"(1%,5%]",53,17,36,0.32075471698113206,Medium
+B0_half,val,21,Hospital bed,>5%,242,196,46,0.8099173553719008,Large
+B0_half,val,2,Bedside monitor,<=1%,311,187,124,0.6012861736334405,Small
+B0_half,val,2,Bedside monitor,"(1%,5%]",162,119,43,0.7345679012345679,Medium
+B0_half,val,2,Bedside monitor,>5%,16,11,5,0.6875,Large
+B0_half,val,24,Infusion pump,<=1%,45,19,26,0.4222222222222222,Small
+B0_half,val,24,Infusion pump,"(1%,5%]",18,14,4,0.7777777777777778,Medium
+B0_half,val,24,Infusion pump,>5%,1,1,0,1.0,Large
+B0_half,val,52,Ventilator,<=1%,1,0,1,0.0,Small
+B0_half,val,52,Ventilator,"(1%,5%]",24,3,21,0.125,Medium
+B0_half,val,52,Ventilator,>5%,31,22,9,0.7096774193548387,Large
+B0_half,val,55,Wheelchair,<=1%,3,0,3,0.0,Small
+B0_half,val,55,Wheelchair,"(1%,5%]",2,0,2,0.0,Medium
+B0_half,val,55,Wheelchair,>5%,5,3,2,0.6,Large
+B0_half,val,pooled,Five devices pooled,<=1%,373,211,162,0.5656836461126006,Small
+B0_half,val,pooled,Five devices pooled,"(1%,5%]",259,153,106,0.5907335907335908,Medium
+B0_half,val,pooled,Five devices pooled,>5%,295,233,62,0.7898305084745763,Large
+A2,val,21,Hospital bed,<=1%,13,6,7,0.46153846153846156,Small
+A2,val,21,Hospital bed,"(1%,5%]",53,22,31,0.41509433962264153,Medium
+A2,val,21,Hospital bed,>5%,242,194,48,0.8016528925619835,Large
+A2,val,2,Bedside monitor,<=1%,311,176,135,0.5659163987138264,Small
+A2,val,2,Bedside monitor,"(1%,5%]",162,122,40,0.7530864197530864,Medium
+A2,val,2,Bedside monitor,>5%,16,8,8,0.5,Large
+A2,val,24,Infusion pump,<=1%,45,14,31,0.3111111111111111,Small
+A2,val,24,Infusion pump,"(1%,5%]",18,11,7,0.6111111111111112,Medium
+A2,val,24,Infusion pump,>5%,1,1,0,1.0,Large
+A2,val,52,Ventilator,<=1%,1,0,1,0.0,Small
+A2,val,52,Ventilator,"(1%,5%]",24,3,21,0.125,Medium
+A2,val,52,Ventilator,>5%,31,12,19,0.3870967741935484,Large
+A2,val,55,Wheelchair,<=1%,3,0,3,0.0,Small
+A2,val,55,Wheelchair,"(1%,5%]",2,0,2,0.0,Medium
+A2,val,55,Wheelchair,>5%,5,3,2,0.6,Large
+A2,val,pooled,Five devices pooled,<=1%,373,196,177,0.5254691689008043,Small
+A2,val,pooled,Five devices pooled,"(1%,5%]",259,158,101,0.61003861003861,Medium
+A2,val,pooled,Five devices pooled,>5%,295,218,77,0.7389830508474576,Large
+A4,val,21,Hospital bed,<=1%,13,6,7,0.46153846153846156,Small
+A4,val,21,Hospital bed,"(1%,5%]",53,29,24,0.5471698113207547,Medium
+A4,val,21,Hospital bed,>5%,242,190,52,0.7851239669421488,Large
+A4,val,2,Bedside monitor,<=1%,311,202,109,0.6495176848874598,Small
+A4,val,2,Bedside monitor,"(1%,5%]",162,121,41,0.7469135802469136,Medium
+A4,val,2,Bedside monitor,>5%,16,6,10,0.375,Large
+A4,val,24,Infusion pump,<=1%,45,20,25,0.4444444444444444,Small
+A4,val,24,Infusion pump,"(1%,5%]",18,14,4,0.7777777777777778,Medium
+A4,val,24,Infusion pump,>5%,1,1,0,1.0,Large
+A4,val,52,Ventilator,<=1%,1,0,1,0.0,Small
+A4,val,52,Ventilator,"(1%,5%]",24,3,21,0.125,Medium
+A4,val,52,Ventilator,>5%,31,14,17,0.45161290322580644,Large
+A4,val,55,Wheelchair,<=1%,3,0,3,0.0,Small
+A4,val,55,Wheelchair,"(1%,5%]",2,0,2,0.0,Medium
+A4,val,55,Wheelchair,>5%,5,3,2,0.6,Large
+A4,val,pooled,Five devices pooled,<=1%,373,228,145,0.6112600536193029,Small
+A4,val,pooled,Five devices pooled,"(1%,5%]",259,167,92,0.6447876447876448,Medium
+A4,val,pooled,Five devices pooled,>5%,295,214,81,0.7254237288135593,Large
+B0_half,test,21,Hospital bed,<=1%,7,1,6,0.14285714285714285,Small
+B0_half,test,21,Hospital bed,"(1%,5%]",26,10,16,0.38461538461538464,Medium
+B0_half,test,21,Hospital bed,>5%,134,109,25,0.8134328358208955,Large
+B0_half,test,2,Bedside monitor,<=1%,154,97,57,0.6298701298701299,Small
+B0_half,test,2,Bedside monitor,"(1%,5%]",85,62,23,0.7294117647058823,Medium
+B0_half,test,2,Bedside monitor,>5%,20,13,7,0.65,Large
+B0_half,test,24,Infusion pump,<=1%,20,9,11,0.45,Small
+B0_half,test,24,Infusion pump,"(1%,5%]",13,9,4,0.6923076923076923,Medium
+B0_half,test,24,Infusion pump,>5%,2,1,1,0.5,Large
+B0_half,test,52,Ventilator,<=1%,2,0,2,0.0,Small
+B0_half,test,52,Ventilator,"(1%,5%]",13,6,7,0.46153846153846156,Medium
+B0_half,test,52,Ventilator,>5%,25,11,14,0.44,Large
+B0_half,test,55,Wheelchair,<=1%,0,0,0,,Small
+B0_half,test,55,Wheelchair,"(1%,5%]",1,1,0,1.0,Medium
+B0_half,test,55,Wheelchair,>5%,2,1,1,0.5,Large
+B0_half,test,pooled,Five devices pooled,<=1%,183,107,76,0.5846994535519126,Small
+B0_half,test,pooled,Five devices pooled,"(1%,5%]",138,88,50,0.6376811594202898,Medium
+B0_half,test,pooled,Five devices pooled,>5%,183,135,48,0.7377049180327869,Large
+A2,test,21,Hospital bed,<=1%,7,1,6,0.14285714285714285,Small
+A2,test,21,Hospital bed,"(1%,5%]",26,4,22,0.15384615384615385,Medium
+A2,test,21,Hospital bed,>5%,134,112,22,0.835820895522388,Large
+A2,test,2,Bedside monitor,<=1%,154,97,57,0.6298701298701299,Small
+A2,test,2,Bedside monitor,"(1%,5%]",85,63,22,0.7411764705882353,Medium
+A2,test,2,Bedside monitor,>5%,20,11,9,0.55,Large
+A2,test,24,Infusion pump,<=1%,20,7,13,0.35,Small
+A2,test,24,Infusion pump,"(1%,5%]",13,8,5,0.6153846153846154,Medium
+A2,test,24,Infusion pump,>5%,2,0,2,0.0,Large
+A2,test,52,Ventilator,<=1%,2,0,2,0.0,Small
+A2,test,52,Ventilator,"(1%,5%]",13,4,9,0.3076923076923077,Medium
+A2,test,52,Ventilator,>5%,25,4,21,0.16,Large
+A2,test,55,Wheelchair,<=1%,0,0,0,,Small
+A2,test,55,Wheelchair,"(1%,5%]",1,0,1,0.0,Medium
+A2,test,55,Wheelchair,>5%,2,0,2,0.0,Large
+A2,test,pooled,Five devices pooled,<=1%,183,105,78,0.5737704918032787,Small
+A2,test,pooled,Five devices pooled,"(1%,5%]",138,79,59,0.572463768115942,Medium
+A2,test,pooled,Five devices pooled,>5%,183,127,56,0.6939890710382514,Large
+A4,test,21,Hospital bed,<=1%,7,1,6,0.14285714285714285,Small
+A4,test,21,Hospital bed,"(1%,5%]",26,7,19,0.2692307692307692,Medium
+A4,test,21,Hospital bed,>5%,134,110,24,0.8208955223880597,Large
+A4,test,2,Bedside monitor,<=1%,154,117,37,0.7597402597402597,Small
+A4,test,2,Bedside monitor,"(1%,5%]",85,64,21,0.7529411764705882,Medium
+A4,test,2,Bedside monitor,>5%,20,11,9,0.55,Large
+A4,test,24,Infusion pump,<=1%,20,11,9,0.55,Small
+A4,test,24,Infusion pump,"(1%,5%]",13,9,4,0.6923076923076923,Medium
+A4,test,24,Infusion pump,>5%,2,0,2,0.0,Large
+A4,test,52,Ventilator,<=1%,2,0,2,0.0,Small
+A4,test,52,Ventilator,"(1%,5%]",13,3,10,0.23076923076923078,Medium
+A4,test,52,Ventilator,>5%,25,3,22,0.12,Large
+A4,test,55,Wheelchair,<=1%,0,0,0,,Small
+A4,test,55,Wheelchair,"(1%,5%]",1,0,1,0.0,Medium
+A4,test,55,Wheelchair,>5%,2,0,2,0.0,Large
+A4,test,pooled,Five devices pooled,<=1%,183,129,54,0.7049180327868853,Small
+A4,test,pooled,Five devices pooled,"(1%,5%]",138,83,55,0.6014492753623188,Medium
+A4,test,pooled,Five devices pooled,>5%,183,124,59,0.6775956284153005,Large

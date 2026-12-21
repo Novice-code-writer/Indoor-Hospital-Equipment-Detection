@@ -1,0 +1,6 @@
+﻿Class,Class ID,Experiment train GT,Validation GT,Test GT
+Hospital bed,21,580,308,167
+Bedside monitor,2,896,489,259
+Infusion pump,24,138,64,35
+Ventilator,52,112,56,40
+Wheelchair,55,23,10,3

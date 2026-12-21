@@ -1,0 +1,3 @@
+﻿split,images,GT,mapping_classes,GT_classes,absent_ids,absent_names
+val,882,10195,58,57,22,hs
+test,442,5259,58,57,50,tv

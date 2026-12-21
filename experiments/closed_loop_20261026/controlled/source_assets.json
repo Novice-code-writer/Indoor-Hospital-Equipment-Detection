@@ -1,0 +1,120 @@
+{
+  "seed": 42,
+  "assets": [
+    {
+      "image": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\images\\image_3709_jpg.rf.9452f89b51c977c1fed5a4e7ce6d6d75.jpg",
+      "label": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\labels\\image_3709_jpg.rf.9452f89b51c977c1fed5a4e7ce6d6d75.txt",
+      "line_index0": 3,
+      "bbox_normalized": [
+        0.341015625,
+        0.6291666666666667,
+        0.68203125,
+        0.7388888888888889
+      ],
+      "overlap_ratio": 0.10658949779948146,
+      "quality_rank": 0.4502300347222222,
+      "model_class_id": 21,
+      "class_name": "hospital_bed",
+      "crop": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\closed_loop_20261026\\controlled\\assets\\class21_1.png",
+      "crop_pixel_box": [
+        0,
+        186,
+        873,
+        719
+      ],
+      "source_sha256": "0e51fa8a3ca81062bdbc47d49034348bc0db0b9f698b38d60b09a0325545beeb",
+      "crop_sha256": "894d0245cd832c7a7721b636215a8ca7b195c2cb7360087c5d0e40aa6f13c847"
+    },
+    {
+      "image": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\images\\image_404_jpg.rf.301f504c5ba6ae73753a70af6b5ce3ec.jpg",
+      "label": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\labels\\image_404_jpg.rf.301f504c5ba6ae73753a70af6b5ce3ec.txt",
+      "line_index0": 24,
+      "bbox_normalized": [
+        0.5317391304347826,
+        0.7035225048923679,
+        0.8208695652173913,
+        0.5916503587736465
+      ],
+      "overlap_ratio": 0.3994099564591782,
+      "quality_rank": 0.2916872287926487,
+      "model_class_id": 21,
+      "class_name": "hospital_bed",
+      "crop": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\closed_loop_20261026\\controlled\\assets\\class21_2.png",
+      "crop_pixel_box": [
+        279,
+        625,
+        2167,
+        1532
+      ],
+      "source_sha256": "9da6ee785e878fd2b294c6d72b89390744efb42ee7dadb30e340613ccecf3be6",
+      "crop_sha256": "d93a2d47208e8a58377f6266f2f7e9688932dacdcb0170696a8fce5ad4b52c02"
+    },
+    {
+      "image": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\images\\image_2563_jpg.rf.000447bb3a26836ebf433b58c3dcf5d0.jpg",
+      "label": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\labels\\image_2563_jpg.rf.000447bb3a26836ebf433b58c3dcf5d0.txt",
+      "line_index0": 3,
+      "bbox_normalized": [
+        0.5939122227465786,
+        0.57991513437058,
+        0.6186880604058518,
+        0.7963224893917963
+      ],
+      "overlap_ratio": 0,
+      "quality_rank": 0.4926752164193699,
+      "model_class_id": 55,
+      "class_name": "wheelchair",
+      "crop": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\closed_loop_20261026\\controlled\\assets\\class55_1.png",
+      "crop_pixel_box": [
+        603,
+        257,
+        1914,
+        1383
+      ],
+      "source_sha256": "7d79a3c8cd05053d0f5bb18a0e3b03a3331a9b50484a5fed0de3e92c51f50047",
+      "crop_sha256": "37fd552d3f7c0539e554501ea35c56182a10a6e69ed96b6055e70f587be5805a"
+    },
+    {
+      "image": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\images\\image_4401_jpg.rf.646cf518c3700ce9a55f77bbb0b8c4d1.jpg",
+      "label": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\labels\\image_4401_jpg.rf.646cf518c3700ce9a55f77bbb0b8c4d1.txt",
+      "line_index0": 0,
+      "bbox_normalized": [
+        0.6503846153846153,
+        0.6668449197860963,
+        0.5115384615384615,
+        0.6491978609625668
+      ],
+      "overlap_ratio": 0.6126816216818817,
+      "quality_rank": 0.1286244343891403,
+      "model_class_id": 55,
+      "class_name": "wheelchair",
+      "crop": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\closed_loop_20261026\\controlled\\assets\\class55_2.png",
+      "crop_pixel_box": [
+        513,
+        320,
+        1178,
+        927
+      ],
+      "source_sha256": "369b15318df7ea6c5af50bfe0ca1310e4d28c215fbf394df6576ed351e3dabb1",
+      "crop_sha256": "96cae2382d2488e1b776f80aee138df943c426e297c5606f5982d27eda735640"
+    }
+  ],
+  "backgrounds": [
+    {
+      "image": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\images\\image_3762_jpg.rf.3474442d5aec8f90c8156b812dde9897.jpg",
+      "sha256": "839bc1a1c31c7258a2049cccff816e010069fe70e3e12133ee730f276385690f",
+      "output": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\closed_loop_20261026\\controlled\\background_1.png"
+    },
+    {
+      "image": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\images\\image_2094_jpg.rf.174680fe0514af384d7a4b75e3a74c8e.jpg",
+      "sha256": "57ba7357cd8c977d71840662a096ab622c5bfec3dc0b9006d23b27bb63171552",
+      "output": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\closed_loop_20261026\\controlled\\background_2.png"
+    },
+    {
+      "image": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\images\\image_4363_jpg.rf.45b0ad0be5e54d42afacea0226433045.jpg",
+      "sha256": "bd175418c9c77e3ada433127b862ca492b7cc2c442e51314ae6d890032845e41",
+      "output": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\closed_loop_20261026\\controlled\\background_3.png"
+    }
+  ],
+  "selection": "rank by GT area*(1-max overlap), unique images; backgrounds seed42 shuffle; train-only; no detector scoring",
+  "crop_policy": "rectangular GT-instance crops, retains source context, not segmentation masks"
+}

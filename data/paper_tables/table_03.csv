@@ -1,0 +1,16 @@
+﻿Parameter,B0-full,A2,A4
+Train images,1546,1546,1546
+Epochs,100,100,100
+Seed,42,42,42
+Batch size,1,1,1
+Input size,640,640,640
+Optimizer,SGD,SGD,SGD
+Initial learning rate,0.01,0.01,0.01
+Momentum,0.937,0.937,0.937
+Weight decay,0.0005,0.0005,0.0005
+Warmup epochs,3,3,3
+Cosine schedule,Yes,Yes,Yes
+Close Mosaic epochs,10,10,10
+Precision,FP32,FP32,FP32
+P2 / fusion,No,Yes,Yes
+Attention / area loss,No,No,Yes

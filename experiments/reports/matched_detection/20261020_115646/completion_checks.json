@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "evaluations": 6,
+  "five_class_rows": 30,
+  "size_rows": 108,
+  "validation_images": 882,
+  "test_images": 442,
+  "zero_GT_recall": "null / empty CSV cell, never zero"
+}

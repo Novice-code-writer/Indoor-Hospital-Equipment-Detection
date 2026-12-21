@@ -1,0 +1,77 @@
+{
+  "coordinates": "controlled normalized plane, not metres or a calibrated hospital floor",
+  "H_image_to_plane": [
+    [
+      0.0015625,
+      0,
+      0
+    ],
+    [
+      0,
+      0.0020833333333333333,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "regions": {
+    "Zone A": [
+      [
+        0,
+        0
+      ],
+      [
+        0.4,
+        0
+      ],
+      [
+        0.4,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "Transfer Zone": [
+      [
+        0.4,
+        0
+      ],
+      [
+        0.6,
+        0
+      ],
+      [
+        0.6,
+        1
+      ],
+      [
+        0.4,
+        1
+      ]
+    ],
+    "Zone B": [
+      [
+        0.6,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0.6,
+        1
+      ]
+    ]
+  },
+  "boundary": "x<0.4 A; 0.4<=x<0.6 Transfer; x>=0.6 B"
+}

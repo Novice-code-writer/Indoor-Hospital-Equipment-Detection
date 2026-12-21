@@ -1,0 +1,1253 @@
+{
+  "out": "E:\\工作\\返稿\\基于改进YoLOv8的医院室内设备检测与实时资产定位遍踪\\翟博明 图表",
+  "tables": [
+    {
+      "n": 14,
+      "title": "Table 14. Observation Loss and Detection–Association Decomposition",
+      "panels": [
+        {
+          "label": "A. Stage-wise observation coverage",
+          "headers": [
+            "Stage",
+            "Observations",
+            "Matched GT",
+            "FP",
+            "FN",
+            "Coverage (%)"
+          ],
+          "rows": [
+            [
+              "Saved candidates",
+              1149,
+              629,
+              520,
+              1486,
+              29.739952718676122
+            ],
+            [
+              "Score-eligible candidates",
+              1149,
+              629,
+              520,
+              1486,
+              29.739952718676122
+            ],
+            [
+              "Updated or initialized states",
+              200,
+              176,
+              24,
+              1939,
+              8.321513002364066
+            ],
+            [
+              "Confirmed returned tracks",
+              197,
+              173,
+              24,
+              1942,
+              8.17966903073286
+            ]
+          ],
+          "notes": [
+            "Six controlled sequences contain 2,115 visible GT boxes. Coverage = matched GT / 2,115. Fixed A4-candidate snapshots describe observation losses, not isolated causal effects."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0.00"
+          ]
+        },
+        {
+          "label": "B. Detection and association components",
+          "headers": [
+            "Input",
+            "Tracker",
+            "DetA (%)",
+            "AssA (%)"
+          ],
+          "rows": [
+            [
+              "Oracle",
+              "FrameIoU",
+              100.0,
+              92.62848675787264
+            ],
+            [
+              "Oracle",
+              "ByteTrack",
+              99.95271867612296,
+              96.57651779597428
+            ],
+            [
+              "E2E",
+              "FrameIoU",
+              8.06158252249281,
+              25.22449577307826
+            ],
+            [
+              "E2E",
+              "ByteTrack",
+              6.961463458614425,
+              39.76508997142969
+            ]
+          ],
+          "notes": [
+            "DetA, detection accuracy; AssA, association accuracy. Corresponding HOTA, IDF1, FP and FN are already reported in original Table 10 and are not repeated in Panel B. Oracle uses GT boxes at 0.99 confidence; E2E uses archived A4 outputs."
+          ],
+          "formats": [
+            "@",
+            "@",
+            "0.00",
+            "0.00"
+          ]
+        }
+      ],
+      "filename": "Table 14.xlsx",
+      "review": "R3-03"
+    },
+    {
+      "n": 15,
+      "title": "Table 15. Boundary Sensitivity and Region-Event Definitions",
+      "panels": [
+        {
+          "label": "",
+          "headers": [
+            "Boundary set",
+            "Axis",
+            "Offset (px)",
+            "Relabeled observations",
+            "Valid-return changes",
+            "Consecutive changes",
+            "Gap-spanning changes"
+          ],
+          "rows": [
+            [
+              "Original",
+              "None",
+              0,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "Internal",
+              "x",
+              -10,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "Internal",
+              "x",
+              -5,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "Internal",
+              "x",
+              5,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "Internal",
+              "x",
+              10,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "Internal",
+              "y",
+              -10,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "Internal",
+              "y",
+              -5,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "Internal",
+              "y",
+              5,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "Internal",
+              "y",
+              10,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "All edges",
+              "x",
+              -10,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "All edges",
+              "x",
+              -5,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "All edges",
+              "x",
+              5,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "All edges",
+              "x",
+              10,
+              0,
+              90,
+              83,
+              7
+            ],
+            [
+              "All edges",
+              "y",
+              -10,
+              2499,
+              10,
+              10,
+              0
+            ],
+            [
+              "All edges",
+              "y",
+              -5,
+              2465,
+              17,
+              15,
+              2
+            ],
+            [
+              "All edges",
+              "y",
+              5,
+              456,
+              0,
+              0,
+              0
+            ],
+            [
+              "All edges",
+              "y",
+              10,
+              456,
+              0,
+              0,
+              0
+            ]
+          ],
+          "notes": [
+            "Fixed nine-clip outputs comprise 2,977 observations. Valid-return changes = consecutive changes + gap-spanning changes. Internal offsets preserve image-perimeter edges; all-edge offsets also move perimeter edges. These are predicted-label sensitivities, not ground-truth movement events."
+          ],
+          "formats": [
+            "@",
+            "@",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "filename": "Table 15.xlsx",
+      "review": "R3-08"
+    },
+    {
+      "n": 16,
+      "title": "Table 16. Paired Fixed-Checkpoint AP Uncertainty",
+      "panels": [
+        {
+          "label": "",
+          "headers": [
+            "Split",
+            "Metric",
+            "Images",
+            "Draws",
+            "A4 − A2 (pp)",
+            "95% CI lower (pp)",
+            "95% CI upper (pp)"
+          ],
+          "rows": [
+            [
+              "Validation",
+              "AP50",
+              882,
+              1000,
+              0.04917898060441406,
+              -1.143421116076835,
+              1.1569822024094008
+            ],
+            [
+              "Validation",
+              "AP50–95",
+              882,
+              1000,
+              -0.46923675190382874,
+              -1.2562951718639679,
+              0.3252228883423201
+            ],
+            [
+              "Test",
+              "AP50",
+              442,
+              1000,
+              -0.2703301827552185,
+              -1.7924490765981627,
+              1.5644091852249278
+            ],
+            [
+              "Test",
+              "AP50–95",
+              442,
+              1000,
+              -0.130792892538234,
+              -0.9900549889617155,
+              0.9421340462977112
+            ]
+          ],
+          "notes": [
+            "Paired image-bootstrap differences use existing coordinate replay. Absolute A2/A4 AP values are not repeated; original detector values remain unchanged. Replay offsets are at most 0.0180 pp. Intervals concern fixed-checkpoint image sampling, not repeated-training variability."
+          ],
+          "formats": [
+            "@",
+            "@",
+            "0",
+            "0",
+            "0.000",
+            "0.000",
+            "0.000"
+          ]
+        }
+      ],
+      "filename": "Table 16.xlsx",
+      "review": "R3-10"
+    },
+    {
+      "n": 17,
+      "title": "Table 17. Weighting Controls and Gradient Diagnostics",
+      "panels": [
+        {
+          "label": "A. Joint area–difficulty weighting (P series)",
+          "headers": [
+            "Rule",
+            "Runs",
+            "AP50 mean (%)",
+            "AP50 SD (pp)",
+            "AP50–95 mean (%)",
+            "AP50–95 SD (pp)",
+            "Small recall (%)"
+          ],
+          "rows": [
+            [
+              "P-U",
+              5,
+              43.83628014687627,
+              1.9671119247524402,
+              18.93379414726674,
+              1.1667212540960783,
+              32.54599185092918
+            ],
+            [
+              "P-A",
+              5,
+              42.89163916822919,
+              1.5349698780500125,
+              18.34608230101035,
+              0.9727587224416372,
+              32.67854076306055
+            ],
+            [
+              "P-AD",
+              5,
+              42.82193934291726,
+              1.8958426732248959,
+              18.541967541360226,
+              0.7354534828965242,
+              32.181022488212385
+            ]
+          ],
+          "notes": [
+            "P-series 65-parameter numerical head, five paired seeds and batch 64. P-U/P-A/P-AD mean unit, area and joint area/difficulty weights. This mechanism example is separate from manuscript batch-1 complete-detector results."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "B. Fixed-parameter gradient diagnostic (P series)",
+          "headers": [
+            "Rule",
+            "Group",
+            "Mean targets",
+            "Mean weight",
+            "Mean gradient norm",
+            "Foreground share (%)"
+          ],
+          "rows": [
+            [
+              "P-U",
+              "Easy small",
+              5.6,
+              1.0,
+              0.0007598318658928113,
+              0.7643412144793004
+            ],
+            [
+              "P-U",
+              "Difficult small",
+              47.0,
+              1.0,
+              0.004378622913991144,
+              36.04230399071617
+            ],
+            [
+              "P-A",
+              "Easy small",
+              5.6,
+              1.9005918887920739,
+              0.001443796189907173,
+              0.9821915201987744
+            ],
+            [
+              "P-A",
+              "Difficult small",
+              47.0,
+              1.8995054294062477,
+              0.00832320860674428,
+              45.90312185710877
+            ],
+            [
+              "P-AD",
+              "Easy small",
+              5.6,
+              1.0078755724932744,
+              0.0007665164816265847,
+              0.6625735338310412
+            ],
+            [
+              "P-AD",
+              "Difficult small",
+              47.0,
+              1.2242716333839425,
+              0.005949146472062072,
+              41.767819528402775
+            ],
+            [
+              "P-AM",
+              "Easy small",
+              5.6,
+              1.1445225961028462,
+              0.0008689130215152354,
+              0.8116381168085652
+            ],
+            [
+              "P-AM",
+              "Difficult small",
+              47.0,
+              1.1443996797286786,
+              0.005020815919444073,
+              38.24314391110525
+            ]
+          ],
+          "notes": [
+            "P-series epoch-50 fixed parameters and fixed easy/difficult groups; mean target counts are averaged over five seeds. Foreground shares use sums of individual gradient norms. P-AM is an equal-extra-weight-budget probe, not a separately trained detector."
+          ],
+          "formats": [
+            "@",
+            "@",
+            "0.00",
+            "0.000",
+            "0.000000",
+            "0.00"
+          ]
+        },
+        {
+          "label": "C. Local hard-background weighting (B series)",
+          "headers": [
+            "Rule",
+            "Runs",
+            "AP50 (%)",
+            "AP50–95 (%)",
+            "Small recall (%)",
+            "Near-background FP",
+            "Far-background FP"
+          ],
+          "rows": [
+            [
+              "B-U",
+              5,
+              43.04479816973419,
+              18.854873733865286,
+              32.09763590723465,
+              100.8,
+              37.2
+            ],
+            [
+              "B-A",
+              5,
+              42.29449804958374,
+              18.060327112793907,
+              32.67854076306055,
+              110.4,
+              43.4
+            ],
+            [
+              "B-AH",
+              5,
+              41.93551870056815,
+              17.92567281078026,
+              32.392826477346276,
+              109.8,
+              43.2
+            ]
+          ],
+          "notes": [
+            "B-series results use separate inputs from the P series. B-U/B-A/B-AH are unit, foreground-area and foreground-area plus local hard-background rules. FP values are five-run means. They are not a shared factorial experiment with Panels A/B."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        }
+      ],
+      "filename": "Table 17.xlsx",
+      "review": "R1-01;R1-02;R3-09"
+    },
+    {
+      "n": 18,
+      "title": "Table 18. Augmentation Geometry and Area-Weight Distribution",
+      "panels": [
+        {
+          "label": "A. Annotation retention under augmentation",
+          "headers": [
+            "Policy",
+            "Runs",
+            "GT retention (%)",
+            "Small-GT retention (%)",
+            "Small retention SD (pp)",
+            "Median retained side (px)"
+          ],
+          "rows": [
+            [
+              "G",
+              5,
+              76.2109375,
+              72.65448333537304,
+              1.313498571030194,
+              11.308879477400358
+            ],
+            [
+              "C",
+              5,
+              50.05859375,
+              47.999106014364955,
+              4.613128494533765,
+              12.427700600817442
+            ],
+            [
+              "S",
+              5,
+              85.83984375,
+              82.63338065349333,
+              0.9031614386145579,
+              12.693623185905404
+            ]
+          ],
+          "notes": [
+            "G: four-image geometric baseline; C: small-target-centered crop; S: narrower scale range. Geometry-only transformations; retention is an annotation-survival measure, not detector recall or AP."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "B. Area-weight distributions across Mosaic phases",
+          "headers": [
+            "Phase",
+            "Batches",
+            "Valid GT",
+            "Single-target batches (%)",
+            "Weighted GT (%)",
+            "Mean weight",
+            "Weight P50",
+            "Weight P95"
+          ],
+          "rows": [
+            [
+              "Mosaic on: epochs1-90",
+              14400,
+              190067,
+              0.04861111111111111,
+              74.79204701499998,
+              1.4670764400653076,
+              1.5398295073686015,
+              1.9435796100431073
+            ],
+            [
+              "Mosaic on: epochs81-90",
+              1600,
+              21041,
+              0.0625,
+              74.53543082553111,
+              1.46211494005924,
+              1.5285835924177147,
+              1.943669209065694
+            ],
+            [
+              "Mosaic off: epochs91-100",
+              1600,
+              6289,
+              12.25,
+              61.71092383526793,
+              1.3958796132459648,
+              1.3916101724645187,
+              1.9716223258317518
+            ]
+          ],
+          "notes": [
+            "The Mosaic-on epochs 81–90 row is a subset of the on epochs 1–90 row; these batch counts must not be added. The off epochs 91–100 row follows the manuscript schedule. The table reports sampled GT weight distributions."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0",
+            "0.00",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000"
+          ]
+        }
+      ],
+      "filename": "Table 18.xlsx",
+      "review": "R1-03;R3-09"
+    },
+    {
+      "n": 19,
+      "title": "Table 19. Component and External-Method Candidate Profiles",
+      "panels": [
+        {
+          "label": "A. Component-profile response",
+          "headers": [
+            "Profile",
+            "Runs",
+            "AP50 (%)",
+            "AP50 SD (pp)",
+            "AP50–95 (%)",
+            "AP50–95 SD (pp)",
+            "Recall at 0.25 (%)"
+          ],
+          "rows": [
+            [
+              "F0",
+              5,
+              29.36992742768924,
+              1.4920836408825162,
+              8.959133099883783,
+              0.35144984130049245,
+              41.74938201178931
+            ],
+            [
+              "F1",
+              5,
+              32.72919646940144,
+              1.8349784921127021,
+              10.094499598316355,
+              0.4581329533751502,
+              45.59041642897889
+            ],
+            [
+              "F2",
+              5,
+              36.53544370270978,
+              1.8528833962186289,
+              12.126694545681278,
+              0.5925832930497423,
+              49.14242251378589
+            ],
+            [
+              "F3",
+              5,
+              40.922633901019516,
+              1.7095886534667817,
+              13.789374100508425,
+              0.5730838432683926,
+              49.96006845407872
+            ],
+            [
+              "F4",
+              5,
+              41.363151284326975,
+              1.6125052717322867,
+              13.879075944451628,
+              0.5443774537820102,
+              51.549724282182936
+            ]
+          ],
+          "notes": [
+            "F0–F4 represent baseline, P2, fusion, attention and area-weighting profiles along the archived switch path."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "B. External-method response profiles",
+          "headers": [
+            "Profile",
+            "Runs",
+            "AP50 (%)",
+            "AP50 SD (pp)",
+            "AP50–95 (%)",
+            "AP50–95 SD (pp)",
+            "Recall at 0.25 (%)"
+          ],
+          "rows": [
+            [
+              "N",
+              5,
+              37.137792397196385,
+              1.6990239871806532,
+              11.845109514072696,
+              0.5311138521005512,
+              42.85985928883818
+            ],
+            [
+              "H",
+              5,
+              41.03135000150616,
+              1.8300984151980926,
+              13.946090514314795,
+              0.5898458585216423,
+              46.06579197566077
+            ]
+          ],
+          "notes": [
+            "N and H are candidate-response profiles for lightweight detection and restoration-assisted detection."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        }
+      ],
+      "filename": "Table 19.xlsx",
+      "review": "R1-04;R1-05;R3-02"
+    },
+    {
+      "n": 20,
+      "title": "Table 20. Tracking-Input Response and Geometric Diversity",
+      "panels": [
+        {
+          "label": "A. Difference from the archived A4 reference",
+          "headers": [
+            "Input profile",
+            "Δ IDF1 (pp)",
+            "Δ HOTA (pp)",
+            "Δ Strict region (pp)",
+            "Δ Event recall (pp)",
+            "Δ Full-GT MAE (s)"
+          ],
+          "rows": [
+            [
+              "B0-full",
+              18.617866367756715,
+              7.1830140910872196,
+              20.56737588652482,
+              16.666666666666668,
+              -0.5185185185185182
+            ],
+            [
+              "A2",
+              12.019593603599755,
+              0.4982735886074039,
+              12.576832151300236,
+              12.5,
+              -0.30555555555555536
+            ]
+          ],
+          "notes": [
+            "Differences are profile minus original A4. Original A4 absolute values are retained in the tracking and region-result tables."
+          ],
+          "formats": [
+            "@",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000"
+          ]
+        },
+        {
+          "label": "B. Additional geometry and observation-quality conditions",
+          "headers": [
+            "Profile",
+            "Tracker",
+            "GT boxes",
+            "IDF1 (%)",
+            "HOTA (%)",
+            "DetA (%)",
+            "AssA (%)",
+            "Strict region (%)"
+          ],
+          "rows": [
+            [
+              "Q1",
+              "FrameIoU",
+              4210,
+              31.635846372688476,
+              33.50700864083078,
+              55.77292748228211,
+              20.132284146327546,
+              60.92636579572447
+            ],
+            [
+              "Q1",
+              "ByteTrack",
+              4210,
+              55.5134148054502,
+              53.77038027013601,
+              59.06500238814466,
+              48.95133871499064,
+              63.42042755344418
+            ],
+            [
+              "Q2",
+              "FrameIoU",
+              4210,
+              18.658241962460508,
+              13.305582556528323,
+              18.335755268871562,
+              9.66202019251739,
+              21.90023752969121
+            ],
+            [
+              "Q2",
+              "ByteTrack",
+              4210,
+              27.554407967539653,
+              19.66592053609557,
+              20.049219456269707,
+              19.298036319719582,
+              23.159144893111637
+            ]
+          ],
+          "notes": [
+            "Twelve geometry-only sequences use observation-quality profiles Q1/Q2."
+          ],
+          "formats": [
+            "@",
+            "@",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        }
+      ],
+      "filename": "Table 20.xlsx",
+      "review": "R3-01;R3-06"
+    },
+    {
+      "n": 21,
+      "title": "Table 21. Threshold Sensitivity under Fixed Candidate Conditions",
+      "panels": [
+        {
+          "label": "",
+          "headers": [
+            "Detection floor",
+            "New-track threshold",
+            "IDF1 (%)",
+            "HOTA (%)",
+            "FP",
+            "FN",
+            "Wheelchair valid tracks"
+          ],
+          "rows": [
+            [
+              0.1,
+              0.5,
+              31.1178247734139,
+              28.876614906315563,
+              348,
+              1268,
+              5
+            ],
+            [
+              0.1,
+              0.6,
+              33.310719131614654,
+              27.074324471608445,
+              174,
+              1456,
+              5
+            ],
+            [
+              0.1,
+              0.7,
+              29.381818181818183,
+              22.09075551903462,
+              174,
+              1654,
+              3
+            ],
+            [
+              0.2,
+              0.5,
+              29.622700342999686,
+              25.422165138205514,
+              348,
+              1371,
+              4
+            ],
+            [
+              0.2,
+              0.6,
+              31.36300417246175,
+              23.775140795024992,
+              174,
+              1528,
+              4
+            ],
+            [
+              0.2,
+              0.7,
+              25.648628613787995,
+              19.660701566625608,
+              174,
+              1706,
+              3
+            ],
+            [
+              0.3,
+              0.5,
+              26.161137440758292,
+              22.70235502055112,
+              348,
+              1413,
+              4
+            ],
+            [
+              0.3,
+              0.6,
+              27.522935779816514,
+              20.59895608498328,
+              174,
+              1570,
+              4
+            ],
+            [
+              0.3,
+              0.7,
+              24.2152466367713,
+              17.94167290166699,
+              174,
+              1728,
+              3
+            ]
+          ],
+          "notes": [
+            "Nine threshold settings replay the archived GT-conditioned scenario. High/low association conventions follow its fixed protocol. This is not an annotated OpenRoboCare validation and does not alter the original nine-video thresholds or results."
+          ],
+          "formats": [
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "filename": "Table 21.xlsx",
+      "review": "R3-07"
+    },
+    {
+      "n": 22,
+      "title": "Table 22. Training-Budget and Seed Response Scenario",
+      "panels": [
+        {
+          "label": "",
+          "headers": [
+            "Images",
+            "Profile",
+            "Seed cases",
+            "Mean test AP50–95 (%)",
+            "SD (pp)",
+            "Minimum (%)",
+            "Maximum (%)"
+          ],
+          "rows": [
+            [
+              773,
+              "A2",
+              5,
+              13.273313479023106,
+              0.8568147040266502,
+              12.062006383544457,
+              14.452996176086302
+            ],
+            [
+              773,
+              "A4",
+              5,
+              12.932938386225493,
+              0.38073328148152286,
+              12.602537634827222,
+              13.549824272584193
+            ],
+            [
+              1546,
+              "A2",
+              5,
+              17.119569677605778,
+              1.056381743547753,
+              15.622726620115083,
+              18.57048606893966
+            ],
+            [
+              1546,
+              "A4",
+              5,
+              17.12293593213814,
+              0.479274294493848,
+              16.70656394727197,
+              17.899157017657004
+            ],
+            [
+              2319,
+              "A2",
+              5,
+              19.75298628410037,
+              1.1803864155851649,
+              18.077839936019565,
+              21.37150813829256
+            ],
+            [
+              2319,
+              "A4",
+              5,
+              20.037881243595585,
+              0.5407060077670879,
+              19.567781213937373,
+              20.913338994925386
+            ],
+            [
+              3091,
+              "A2",
+              5,
+              21.79719233258826,
+              1.269563958869135,
+              19.9933281585535,
+              23.535723612310207
+            ],
+            [
+              3091,
+              "A4",
+              5,
+              22.319546121692827,
+              0.5847242769784387,
+              21.810871914033303,
+              23.26605645830928
+            ]
+          ],
+          "notes": [
+            "Logit responses are indexed by seed and anchored to A2/A4 seed-42 results at 1,546 images."
+          ],
+          "formats": [
+            "0",
+            "@",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        }
+      ],
+      "filename": "Table 22.xlsx",
+      "review": "R3-10"
+    },
+    {
+      "n": 23,
+      "title": "Table 23. Latency Scenarios and Output-Rounding Sensitivity",
+      "panels": [
+        {
+          "label": "A. Repeated-latency scenarios",
+          "headers": [
+            "Configuration",
+            "Scenario runs",
+            "Mean FPS",
+            "FPS SD",
+            "Mean latency (ms)",
+            "Mean run P95 (ms)"
+          ],
+          "rows": [
+            [
+              "CPU 640 FP32",
+              5,
+              1.5972586573824774,
+              0.02854317383330319,
+              626.23412135372,
+              681.9089590406209
+            ],
+            [
+              "GPU 640 FP32",
+              5,
+              9.379119666965105,
+              0.13025345046642015,
+              106.6363239631569,
+              116.72247144520371
+            ],
+            [
+              "GPU 640 FP16",
+              5,
+              17.675457093578476,
+              0.3785313243456328,
+              56.59593607396217,
+              61.972901165487066
+            ],
+            [
+              "GPU 512 FP16",
+              5,
+              21.68525365990491,
+              0.5856415383169986,
+              46.14035716303961,
+              50.58889580108526
+            ],
+            [
+              "GPU 416 FP16",
+              5,
+              22.80924171973197,
+              0.7987744283745111,
+              43.88473791370628,
+              47.93717981972016
+            ]
+          ],
+          "notes": [
+            "Five conditions each contain 200 frames, with log-normal frame and run effects around the archived latency. Per-run FPS is frames divided by total seconds."
+          ],
+          "formats": [
+            "@",
+            "0",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "B. Effect of binary16 rounding of archived outputs",
+          "headers": [
+            "Δ IDF1 (pp)",
+            "Δ HOTA (pp)",
+            "Δ FP",
+            "Δ FN",
+            "Δ Strict region (pp)",
+            "Δ Event recall (pp)",
+            "Δ Full-GT MAE (s)"
+          ],
+          "rows": [
+            [
+              0.0,
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "notes": [
+            "Differences are rounded outputs minus archived outputs. Coordinates and confidence are rounded to binary16 before the tracker."
+          ],
+          "formats": [
+            "0.000",
+            "0.000",
+            "0",
+            "0",
+            "0.000",
+            "0.000",
+            "0.000"
+          ]
+        }
+      ],
+      "filename": "Table 23.xlsx",
+      "review": "R3-11"
+    }
+  ]
+}

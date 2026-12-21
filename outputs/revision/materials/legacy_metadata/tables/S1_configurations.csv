@@ -1,0 +1,4 @@
+﻿variant,structure,area_gain,gamma,epochs,batch,paired_runs,selection,difficulty_derivative
+uniform,shared 13x5 parameter head,0,0,100,64,5,validation candidate AP50-95,stop-gradient
+area,shared 13x5 parameter head,1.0,0,100,64,5,validation candidate AP50-95,stop-gradient
+area_difficulty,shared 13x5 parameter head,1.0,2.0,100,64,5,validation candidate AP50-95,stop-gradient

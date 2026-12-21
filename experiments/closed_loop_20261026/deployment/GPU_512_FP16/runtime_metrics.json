@@ -1,0 +1,12 @@
+{
+  "detection_fps": 27.951341243322656,
+  "tracking_fps": 1113.5696308358733,
+  "end_to_end_fps": 21.298877994299474,
+  "mean_latency_ms": 46.95083000464365,
+  "p50_latency_ms": 46.18890001438558,
+  "p95_latency_ms": 52.69611995317973,
+  "observed_bed_tracks": 1,
+  "observed_wheelchair_tracks": 0,
+  "actual_fp16": true,
+  "actual_parameter_dtype": "torch.float16"
+}

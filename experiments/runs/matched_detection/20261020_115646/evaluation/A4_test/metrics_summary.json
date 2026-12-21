@@ -1,0 +1,35 @@
+{
+  "model": "A4",
+  "split": "test",
+  "weights": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\matched_detection\\20261020_115646\\frozen_weights\\A4_best.pt",
+  "sha256": "cf1b46593a0b6f85ed06c25c02c49dcb10fca6bb6b8ef2ab8d368420b819c585",
+  "images": 442,
+  "GT_boxes": 5259,
+  "metrics": {
+    "metrics/precision(B)": 0.3763317021322769,
+    "metrics/recall(B)": 0.33168550328660706,
+    "metrics/mAP50(B)": 0.29688682114805043,
+    "metrics/mAP50-95(B)": 0.17254858364980116,
+    "fitness": 0.1849824073996261
+  },
+  "protocol": {
+    "imgsz": 640,
+    "batch": 1,
+    "workers": 0,
+    "device": 0,
+    "half": false,
+    "conf": 0.001,
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "augment": false,
+    "model_selection": "0.1*mAP50+0.9*mAP50-95 on Validation only"
+  },
+  "speed_ms_per_image": {
+    "preprocess": 1.026430820447827,
+    "inference": 35.52538453184101,
+    "loss": 0.01584674438200385,
+    "postprocess": 3.8121884764589336
+  },
+  "test_used_for_tuning": false,
+  "predictions_export": "Full-precision post-NMS original-image xywh, zero-based class IDs"
+}

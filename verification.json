@@ -1,0 +1,26 @@
+{
+  "python_source_files_checked": 93,
+  "syntax_check": "passed",
+  "source_word_modified": false,
+  "validated": [
+    "13 paper tables extracted",
+    "90 class/scale recall rows recomputed against archived TP/GT",
+    "28 controlled tracking rows recomputed using official TrackEval and original spatial functions",
+    "five 200-frame timing summaries recomputed",
+    "15 fixed-case IoUs recomputed",
+    "five result figures generated",
+    "1546/882/442 fixed image lists located successfully",
+    "command-line help checked"
+  ],
+  "paper_table6_comparison": {
+    "consistent": 16,
+    "different": 8
+  },
+  "not_executed": [
+    "100-epoch retraining",
+    "PyTorch model inference",
+    "new ByteTrack association run",
+    "new video benchmark"
+  ],
+  "environment_note": "Archive evaluation verified using available Python 3.14; ML requirements target Python 3.11. PyTorch unavailable in current runtime."
+}

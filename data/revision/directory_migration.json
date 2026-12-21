@@ -1,0 +1,16 @@
+{
+  "directory_mappings": {
+    "supplementary_area_weighting/records/environment.json": "outputs/revision/records/legacy_metadata/environment.json",
+    "supplementary_area_weighting/records/file_manifest.csv": "outputs/revision/records/legacy_metadata/file_manifest.csv",
+    "supplementary_area_weighting/records/verification.json": "outputs/revision/records/legacy_metadata/verification.json",
+    "supplementary_area_weighting/materials/tables": "outputs/revision/materials/legacy_metadata/tables",
+    "supplementary_area_weighting/records": "outputs/revision/records",
+    "supplementary_area_weighting/materials": "outputs/revision/materials",
+    "supplementary_area_weighting": "outputs/revision/archive/legacy_directories/supplementary_area_weighting",
+    "revision_learning_extension": "outputs/revision/archive/legacy_directories/revision_learning_extension",
+    "legacy_response": "outputs/revision/archive/legacy_directories/legacy_response",
+    "legacy_response_bundle": "outputs/revision/archive/legacy_directories/legacy_response_bundle",
+    "paper_reference": "outputs/revision/archive/legacy_directories/paper_reference"
+  },
+  "receipt": "outputs/revision/records/root_consolidation_20261218/migration.json"
+}

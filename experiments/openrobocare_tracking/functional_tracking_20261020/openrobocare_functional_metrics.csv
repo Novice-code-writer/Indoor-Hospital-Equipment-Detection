@@ -1,0 +1,9 @@
+﻿clip_id,class_id,class_name,number_of_tracks,mean_track_length,median_track_length,longest_track_length,track_continuity_ratio,lost_to_reactivated_count,removed_track_count,average_tracked_duration,longest_detection_gap,tracked_frame_coverage
+C01_OT10_Task9,0,hospital_bed,0,0,0,0,,0,0,0,0,0.0
+C01_OT10_Task9,1,wheelchair,0,0,0,0,,0,0,0,0,0.0
+C02_OT11_Task15,0,hospital_bed,1,883.0,883.0,883,1.0,0,0,29.4627961294628,0,0.982202447163515
+C02_OT11_Task15,1,wheelchair,0,0,0,0,,0,0,0,0,0.0
+C03_OT13_Task15,0,hospital_bed,1,163.0,163.0,163,1.0,0,0,5.4387721054387725,0,0.18131256952169078
+C03_OT13_Task15,1,wheelchair,0,0,0,0,,0,0,0,0,0.0
+ALL,0,hospital_bed,2,523,523.0,883,1.0,0,0,17.450784117450784,0,0.3878383388950686
+ALL,1,wheelchair,0,0,0,0,,0,0,0,0,0.0

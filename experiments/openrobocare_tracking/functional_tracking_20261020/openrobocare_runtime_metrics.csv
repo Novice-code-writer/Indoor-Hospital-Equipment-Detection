@@ -1,0 +1,5 @@
+﻿clip_id,frames,detection_fps,tracking_fps,end_to_end_fps,mean_latency_ms,p50_latency_ms,p95_latency_ms,input_resolution,inference_imgsz,device,timing_scope,cpu_threads
+C01_OT10_Task9,899,1.8267023166204746,1475.0109500510925,1.3491131194356036,741.2276892084084,644.4251999491826,1061.7240899591707,1920x1080,640,cpu,JPEG read+decode+detection+2 trackers+region lookup+3 overlays+3 video writes; warmup excluded,1
+C02_OT11_Task15,899,2.133021283120545,551.3499361902249,1.5248462488058914,655.8038233579949,631.4125999924727,798.3151499822268,1920x1080,640,cpu,JPEG read+decode+detection+2 trackers+region lookup+3 overlays+3 video writes; warmup excluded,1
+C03_OT13_Task15,899,2.149979541821874,1050.6284883148683,1.535400051131783,651.2960575081878,628.9726000395603,773.6613299755841,1920x1080,640,cpu,JPEG read+decode+detection+2 trackers+region lookup+3 overlays+3 video writes; warmup excluded,1
+ALL,2697,2.025147126505345,871.2060012803117,1.4646094910936307,682.7758566915304,633.8418999803253,872.6152199786155,1920x1080,640,cpu,JPEG read+decode+detection+2 trackers+region lookup+3 overlays+3 video writes; warmup excluded,1

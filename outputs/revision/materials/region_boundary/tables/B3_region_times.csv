@@ -1,0 +1,613 @@
+﻿clip,family,axis,offset_pixels,region,observations,cumulative_track_observation_seconds
+GP-C01,baseline,none,0,Bed Zone,0,0.0
+GP-C01,baseline,none,0,Wheelchair Zone,0,0.0
+GP-C01,baseline,none,0,Transfer Zone,0,0.0
+GP-C01,baseline,none,0,Outside,0,0.0
+GP-C01,internal,x,-10,Bed Zone,0,0.0
+GP-C01,internal,x,-10,Wheelchair Zone,0,0.0
+GP-C01,internal,x,-10,Transfer Zone,0,0.0
+GP-C01,internal,x,-10,Outside,0,0.0
+GP-C01,internal,x,-5,Bed Zone,0,0.0
+GP-C01,internal,x,-5,Wheelchair Zone,0,0.0
+GP-C01,internal,x,-5,Transfer Zone,0,0.0
+GP-C01,internal,x,-5,Outside,0,0.0
+GP-C01,internal,x,5,Bed Zone,0,0.0
+GP-C01,internal,x,5,Wheelchair Zone,0,0.0
+GP-C01,internal,x,5,Transfer Zone,0,0.0
+GP-C01,internal,x,5,Outside,0,0.0
+GP-C01,internal,x,10,Bed Zone,0,0.0
+GP-C01,internal,x,10,Wheelchair Zone,0,0.0
+GP-C01,internal,x,10,Transfer Zone,0,0.0
+GP-C01,internal,x,10,Outside,0,0.0
+GP-C01,internal,y,-10,Bed Zone,0,0.0
+GP-C01,internal,y,-10,Wheelchair Zone,0,0.0
+GP-C01,internal,y,-10,Transfer Zone,0,0.0
+GP-C01,internal,y,-10,Outside,0,0.0
+GP-C01,internal,y,-5,Bed Zone,0,0.0
+GP-C01,internal,y,-5,Wheelchair Zone,0,0.0
+GP-C01,internal,y,-5,Transfer Zone,0,0.0
+GP-C01,internal,y,-5,Outside,0,0.0
+GP-C01,internal,y,5,Bed Zone,0,0.0
+GP-C01,internal,y,5,Wheelchair Zone,0,0.0
+GP-C01,internal,y,5,Transfer Zone,0,0.0
+GP-C01,internal,y,5,Outside,0,0.0
+GP-C01,internal,y,10,Bed Zone,0,0.0
+GP-C01,internal,y,10,Wheelchair Zone,0,0.0
+GP-C01,internal,y,10,Transfer Zone,0,0.0
+GP-C01,internal,y,10,Outside,0,0.0
+GP-C01,all_edges,x,-10,Bed Zone,0,0.0
+GP-C01,all_edges,x,-10,Wheelchair Zone,0,0.0
+GP-C01,all_edges,x,-10,Transfer Zone,0,0.0
+GP-C01,all_edges,x,-10,Outside,0,0.0
+GP-C01,all_edges,x,-5,Bed Zone,0,0.0
+GP-C01,all_edges,x,-5,Wheelchair Zone,0,0.0
+GP-C01,all_edges,x,-5,Transfer Zone,0,0.0
+GP-C01,all_edges,x,-5,Outside,0,0.0
+GP-C01,all_edges,x,5,Bed Zone,0,0.0
+GP-C01,all_edges,x,5,Wheelchair Zone,0,0.0
+GP-C01,all_edges,x,5,Transfer Zone,0,0.0
+GP-C01,all_edges,x,5,Outside,0,0.0
+GP-C01,all_edges,x,10,Bed Zone,0,0.0
+GP-C01,all_edges,x,10,Wheelchair Zone,0,0.0
+GP-C01,all_edges,x,10,Transfer Zone,0,0.0
+GP-C01,all_edges,x,10,Outside,0,0.0
+GP-C01,all_edges,y,-10,Bed Zone,0,0.0
+GP-C01,all_edges,y,-10,Wheelchair Zone,0,0.0
+GP-C01,all_edges,y,-10,Transfer Zone,0,0.0
+GP-C01,all_edges,y,-10,Outside,0,0.0
+GP-C01,all_edges,y,-5,Bed Zone,0,0.0
+GP-C01,all_edges,y,-5,Wheelchair Zone,0,0.0
+GP-C01,all_edges,y,-5,Transfer Zone,0,0.0
+GP-C01,all_edges,y,-5,Outside,0,0.0
+GP-C01,all_edges,y,5,Bed Zone,0,0.0
+GP-C01,all_edges,y,5,Wheelchair Zone,0,0.0
+GP-C01,all_edges,y,5,Transfer Zone,0,0.0
+GP-C01,all_edges,y,5,Outside,0,0.0
+GP-C01,all_edges,y,10,Bed Zone,0,0.0
+GP-C01,all_edges,y,10,Wheelchair Zone,0,0.0
+GP-C01,all_edges,y,10,Transfer Zone,0,0.0
+GP-C01,all_edges,y,10,Outside,0,0.0
+GP-C02,baseline,none,0,Bed Zone,883,29.4627961294628
+GP-C02,baseline,none,0,Wheelchair Zone,0,0.0
+GP-C02,baseline,none,0,Transfer Zone,0,0.0
+GP-C02,baseline,none,0,Outside,0,0.0
+GP-C02,internal,x,-10,Bed Zone,883,29.4627961294628
+GP-C02,internal,x,-10,Wheelchair Zone,0,0.0
+GP-C02,internal,x,-10,Transfer Zone,0,0.0
+GP-C02,internal,x,-10,Outside,0,0.0
+GP-C02,internal,x,-5,Bed Zone,883,29.4627961294628
+GP-C02,internal,x,-5,Wheelchair Zone,0,0.0
+GP-C02,internal,x,-5,Transfer Zone,0,0.0
+GP-C02,internal,x,-5,Outside,0,0.0
+GP-C02,internal,x,5,Bed Zone,883,29.4627961294628
+GP-C02,internal,x,5,Wheelchair Zone,0,0.0
+GP-C02,internal,x,5,Transfer Zone,0,0.0
+GP-C02,internal,x,5,Outside,0,0.0
+GP-C02,internal,x,10,Bed Zone,883,29.4627961294628
+GP-C02,internal,x,10,Wheelchair Zone,0,0.0
+GP-C02,internal,x,10,Transfer Zone,0,0.0
+GP-C02,internal,x,10,Outside,0,0.0
+GP-C02,internal,y,-10,Bed Zone,883,29.4627961294628
+GP-C02,internal,y,-10,Wheelchair Zone,0,0.0
+GP-C02,internal,y,-10,Transfer Zone,0,0.0
+GP-C02,internal,y,-10,Outside,0,0.0
+GP-C02,internal,y,-5,Bed Zone,883,29.4627961294628
+GP-C02,internal,y,-5,Wheelchair Zone,0,0.0
+GP-C02,internal,y,-5,Transfer Zone,0,0.0
+GP-C02,internal,y,-5,Outside,0,0.0
+GP-C02,internal,y,5,Bed Zone,883,29.4627961294628
+GP-C02,internal,y,5,Wheelchair Zone,0,0.0
+GP-C02,internal,y,5,Transfer Zone,0,0.0
+GP-C02,internal,y,5,Outside,0,0.0
+GP-C02,internal,y,10,Bed Zone,883,29.4627961294628
+GP-C02,internal,y,10,Wheelchair Zone,0,0.0
+GP-C02,internal,y,10,Transfer Zone,0,0.0
+GP-C02,internal,y,10,Outside,0,0.0
+GP-C02,all_edges,x,-10,Bed Zone,883,29.4627961294628
+GP-C02,all_edges,x,-10,Wheelchair Zone,0,0.0
+GP-C02,all_edges,x,-10,Transfer Zone,0,0.0
+GP-C02,all_edges,x,-10,Outside,0,0.0
+GP-C02,all_edges,x,-5,Bed Zone,883,29.4627961294628
+GP-C02,all_edges,x,-5,Wheelchair Zone,0,0.0
+GP-C02,all_edges,x,-5,Transfer Zone,0,0.0
+GP-C02,all_edges,x,-5,Outside,0,0.0
+GP-C02,all_edges,x,5,Bed Zone,883,29.4627961294628
+GP-C02,all_edges,x,5,Wheelchair Zone,0,0.0
+GP-C02,all_edges,x,5,Transfer Zone,0,0.0
+GP-C02,all_edges,x,5,Outside,0,0.0
+GP-C02,all_edges,x,10,Bed Zone,883,29.4627961294628
+GP-C02,all_edges,x,10,Wheelchair Zone,0,0.0
+GP-C02,all_edges,x,10,Transfer Zone,0,0.0
+GP-C02,all_edges,x,10,Outside,0,0.0
+GP-C02,all_edges,y,-10,Bed Zone,0,0.0
+GP-C02,all_edges,y,-10,Wheelchair Zone,0,0.0
+GP-C02,all_edges,y,-10,Transfer Zone,0,0.0
+GP-C02,all_edges,y,-10,Outside,883,29.4627961294628
+GP-C02,all_edges,y,-5,Bed Zone,0,0.0
+GP-C02,all_edges,y,-5,Wheelchair Zone,0,0.0
+GP-C02,all_edges,y,-5,Transfer Zone,0,0.0
+GP-C02,all_edges,y,-5,Outside,883,29.4627961294628
+GP-C02,all_edges,y,5,Bed Zone,883,29.4627961294628
+GP-C02,all_edges,y,5,Wheelchair Zone,0,0.0
+GP-C02,all_edges,y,5,Transfer Zone,0,0.0
+GP-C02,all_edges,y,5,Outside,0,0.0
+GP-C02,all_edges,y,10,Bed Zone,883,29.4627961294628
+GP-C02,all_edges,y,10,Wheelchair Zone,0,0.0
+GP-C02,all_edges,y,10,Transfer Zone,0,0.0
+GP-C02,all_edges,y,10,Outside,0,0.0
+GP-C03,baseline,none,0,Bed Zone,163,5.4387721054387725
+GP-C03,baseline,none,0,Wheelchair Zone,0,0.0
+GP-C03,baseline,none,0,Transfer Zone,0,0.0
+GP-C03,baseline,none,0,Outside,0,0.0
+GP-C03,internal,x,-10,Bed Zone,163,5.4387721054387725
+GP-C03,internal,x,-10,Wheelchair Zone,0,0.0
+GP-C03,internal,x,-10,Transfer Zone,0,0.0
+GP-C03,internal,x,-10,Outside,0,0.0
+GP-C03,internal,x,-5,Bed Zone,163,5.4387721054387725
+GP-C03,internal,x,-5,Wheelchair Zone,0,0.0
+GP-C03,internal,x,-5,Transfer Zone,0,0.0
+GP-C03,internal,x,-5,Outside,0,0.0
+GP-C03,internal,x,5,Bed Zone,163,5.4387721054387725
+GP-C03,internal,x,5,Wheelchair Zone,0,0.0
+GP-C03,internal,x,5,Transfer Zone,0,0.0
+GP-C03,internal,x,5,Outside,0,0.0
+GP-C03,internal,x,10,Bed Zone,163,5.4387721054387725
+GP-C03,internal,x,10,Wheelchair Zone,0,0.0
+GP-C03,internal,x,10,Transfer Zone,0,0.0
+GP-C03,internal,x,10,Outside,0,0.0
+GP-C03,internal,y,-10,Bed Zone,163,5.4387721054387725
+GP-C03,internal,y,-10,Wheelchair Zone,0,0.0
+GP-C03,internal,y,-10,Transfer Zone,0,0.0
+GP-C03,internal,y,-10,Outside,0,0.0
+GP-C03,internal,y,-5,Bed Zone,163,5.4387721054387725
+GP-C03,internal,y,-5,Wheelchair Zone,0,0.0
+GP-C03,internal,y,-5,Transfer Zone,0,0.0
+GP-C03,internal,y,-5,Outside,0,0.0
+GP-C03,internal,y,5,Bed Zone,163,5.4387721054387725
+GP-C03,internal,y,5,Wheelchair Zone,0,0.0
+GP-C03,internal,y,5,Transfer Zone,0,0.0
+GP-C03,internal,y,5,Outside,0,0.0
+GP-C03,internal,y,10,Bed Zone,163,5.4387721054387725
+GP-C03,internal,y,10,Wheelchair Zone,0,0.0
+GP-C03,internal,y,10,Transfer Zone,0,0.0
+GP-C03,internal,y,10,Outside,0,0.0
+GP-C03,all_edges,x,-10,Bed Zone,163,5.4387721054387725
+GP-C03,all_edges,x,-10,Wheelchair Zone,0,0.0
+GP-C03,all_edges,x,-10,Transfer Zone,0,0.0
+GP-C03,all_edges,x,-10,Outside,0,0.0
+GP-C03,all_edges,x,-5,Bed Zone,163,5.4387721054387725
+GP-C03,all_edges,x,-5,Wheelchair Zone,0,0.0
+GP-C03,all_edges,x,-5,Transfer Zone,0,0.0
+GP-C03,all_edges,x,-5,Outside,0,0.0
+GP-C03,all_edges,x,5,Bed Zone,163,5.4387721054387725
+GP-C03,all_edges,x,5,Wheelchair Zone,0,0.0
+GP-C03,all_edges,x,5,Transfer Zone,0,0.0
+GP-C03,all_edges,x,5,Outside,0,0.0
+GP-C03,all_edges,x,10,Bed Zone,163,5.4387721054387725
+GP-C03,all_edges,x,10,Wheelchair Zone,0,0.0
+GP-C03,all_edges,x,10,Transfer Zone,0,0.0
+GP-C03,all_edges,x,10,Outside,0,0.0
+GP-C03,all_edges,y,-10,Bed Zone,0,0.0
+GP-C03,all_edges,y,-10,Wheelchair Zone,0,0.0
+GP-C03,all_edges,y,-10,Transfer Zone,0,0.0
+GP-C03,all_edges,y,-10,Outside,163,5.4387721054387725
+GP-C03,all_edges,y,-5,Bed Zone,0,0.0
+GP-C03,all_edges,y,-5,Wheelchair Zone,0,0.0
+GP-C03,all_edges,y,-5,Transfer Zone,0,0.0
+GP-C03,all_edges,y,-5,Outside,163,5.4387721054387725
+GP-C03,all_edges,y,5,Bed Zone,163,5.4387721054387725
+GP-C03,all_edges,y,5,Wheelchair Zone,0,0.0
+GP-C03,all_edges,y,5,Transfer Zone,0,0.0
+GP-C03,all_edges,y,5,Outside,0,0.0
+GP-C03,all_edges,y,10,Bed Zone,163,5.4387721054387725
+GP-C03,all_edges,y,10,Wheelchair Zone,0,0.0
+GP-C03,all_edges,y,10,Transfer Zone,0,0.0
+GP-C03,all_edges,y,10,Outside,0,0.0
+C2-10-1-15,baseline,none,0,Bed Zone,380,25.35023348899266
+C2-10-1-15,baseline,none,0,Wheelchair Zone,0,0.0
+C2-10-1-15,baseline,none,0,Transfer Zone,0,0.0
+C2-10-1-15,baseline,none,0,Outside,129,8.605737158105404
+C2-10-1-15,internal,x,-10,Bed Zone,380,25.35023348899266
+C2-10-1-15,internal,x,-10,Wheelchair Zone,0,0.0
+C2-10-1-15,internal,x,-10,Transfer Zone,0,0.0
+C2-10-1-15,internal,x,-10,Outside,129,8.605737158105404
+C2-10-1-15,internal,x,-5,Bed Zone,380,25.35023348899266
+C2-10-1-15,internal,x,-5,Wheelchair Zone,0,0.0
+C2-10-1-15,internal,x,-5,Transfer Zone,0,0.0
+C2-10-1-15,internal,x,-5,Outside,129,8.605737158105404
+C2-10-1-15,internal,x,5,Bed Zone,380,25.35023348899266
+C2-10-1-15,internal,x,5,Wheelchair Zone,0,0.0
+C2-10-1-15,internal,x,5,Transfer Zone,0,0.0
+C2-10-1-15,internal,x,5,Outside,129,8.605737158105404
+C2-10-1-15,internal,x,10,Bed Zone,380,25.35023348899266
+C2-10-1-15,internal,x,10,Wheelchair Zone,0,0.0
+C2-10-1-15,internal,x,10,Transfer Zone,0,0.0
+C2-10-1-15,internal,x,10,Outside,129,8.605737158105404
+C2-10-1-15,internal,y,-10,Bed Zone,380,25.35023348899266
+C2-10-1-15,internal,y,-10,Wheelchair Zone,0,0.0
+C2-10-1-15,internal,y,-10,Transfer Zone,0,0.0
+C2-10-1-15,internal,y,-10,Outside,129,8.605737158105404
+C2-10-1-15,internal,y,-5,Bed Zone,380,25.35023348899266
+C2-10-1-15,internal,y,-5,Wheelchair Zone,0,0.0
+C2-10-1-15,internal,y,-5,Transfer Zone,0,0.0
+C2-10-1-15,internal,y,-5,Outside,129,8.605737158105404
+C2-10-1-15,internal,y,5,Bed Zone,380,25.35023348899266
+C2-10-1-15,internal,y,5,Wheelchair Zone,0,0.0
+C2-10-1-15,internal,y,5,Transfer Zone,0,0.0
+C2-10-1-15,internal,y,5,Outside,129,8.605737158105404
+C2-10-1-15,internal,y,10,Bed Zone,380,25.35023348899266
+C2-10-1-15,internal,y,10,Wheelchair Zone,0,0.0
+C2-10-1-15,internal,y,10,Transfer Zone,0,0.0
+C2-10-1-15,internal,y,10,Outside,129,8.605737158105404
+C2-10-1-15,all_edges,x,-10,Bed Zone,380,25.35023348899266
+C2-10-1-15,all_edges,x,-10,Wheelchair Zone,0,0.0
+C2-10-1-15,all_edges,x,-10,Transfer Zone,0,0.0
+C2-10-1-15,all_edges,x,-10,Outside,129,8.605737158105404
+C2-10-1-15,all_edges,x,-5,Bed Zone,380,25.35023348899266
+C2-10-1-15,all_edges,x,-5,Wheelchair Zone,0,0.0
+C2-10-1-15,all_edges,x,-5,Transfer Zone,0,0.0
+C2-10-1-15,all_edges,x,-5,Outside,129,8.605737158105404
+C2-10-1-15,all_edges,x,5,Bed Zone,380,25.35023348899266
+C2-10-1-15,all_edges,x,5,Wheelchair Zone,0,0.0
+C2-10-1-15,all_edges,x,5,Transfer Zone,0,0.0
+C2-10-1-15,all_edges,x,5,Outside,129,8.605737158105404
+C2-10-1-15,all_edges,x,10,Bed Zone,380,25.35023348899266
+C2-10-1-15,all_edges,x,10,Wheelchair Zone,0,0.0
+C2-10-1-15,all_edges,x,10,Transfer Zone,0,0.0
+C2-10-1-15,all_edges,x,10,Outside,129,8.605737158105404
+C2-10-1-15,all_edges,y,-10,Bed Zone,0,0.0
+C2-10-1-15,all_edges,y,-10,Wheelchair Zone,0,0.0
+C2-10-1-15,all_edges,y,-10,Transfer Zone,0,0.0
+C2-10-1-15,all_edges,y,-10,Outside,509,33.95597064709806
+C2-10-1-15,all_edges,y,-5,Bed Zone,1,0.066711140760507
+C2-10-1-15,all_edges,y,-5,Wheelchair Zone,0,0.0
+C2-10-1-15,all_edges,y,-5,Transfer Zone,0,0.0
+C2-10-1-15,all_edges,y,-5,Outside,508,33.88925950633756
+C2-10-1-15,all_edges,y,5,Bed Zone,509,33.95597064709806
+C2-10-1-15,all_edges,y,5,Wheelchair Zone,0,0.0
+C2-10-1-15,all_edges,y,5,Transfer Zone,0,0.0
+C2-10-1-15,all_edges,y,5,Outside,0,0.0
+C2-10-1-15,all_edges,y,10,Bed Zone,509,33.95597064709806
+C2-10-1-15,all_edges,y,10,Wheelchair Zone,0,0.0
+C2-10-1-15,all_edges,y,10,Transfer Zone,0,0.0
+C2-10-1-15,all_edges,y,10,Outside,0,0.0
+C2-10-1-9,baseline,none,0,Bed Zone,375,25.016677785190126
+C2-10-1-9,baseline,none,0,Wheelchair Zone,0,0.0
+C2-10-1-9,baseline,none,0,Transfer Zone,0,0.0
+C2-10-1-9,baseline,none,0,Outside,53,3.535690460306871
+C2-10-1-9,internal,x,-10,Bed Zone,375,25.016677785190126
+C2-10-1-9,internal,x,-10,Wheelchair Zone,0,0.0
+C2-10-1-9,internal,x,-10,Transfer Zone,0,0.0
+C2-10-1-9,internal,x,-10,Outside,53,3.535690460306871
+C2-10-1-9,internal,x,-5,Bed Zone,375,25.016677785190126
+C2-10-1-9,internal,x,-5,Wheelchair Zone,0,0.0
+C2-10-1-9,internal,x,-5,Transfer Zone,0,0.0
+C2-10-1-9,internal,x,-5,Outside,53,3.535690460306871
+C2-10-1-9,internal,x,5,Bed Zone,375,25.016677785190126
+C2-10-1-9,internal,x,5,Wheelchair Zone,0,0.0
+C2-10-1-9,internal,x,5,Transfer Zone,0,0.0
+C2-10-1-9,internal,x,5,Outside,53,3.535690460306871
+C2-10-1-9,internal,x,10,Bed Zone,375,25.016677785190126
+C2-10-1-9,internal,x,10,Wheelchair Zone,0,0.0
+C2-10-1-9,internal,x,10,Transfer Zone,0,0.0
+C2-10-1-9,internal,x,10,Outside,53,3.535690460306871
+C2-10-1-9,internal,y,-10,Bed Zone,375,25.016677785190126
+C2-10-1-9,internal,y,-10,Wheelchair Zone,0,0.0
+C2-10-1-9,internal,y,-10,Transfer Zone,0,0.0
+C2-10-1-9,internal,y,-10,Outside,53,3.535690460306871
+C2-10-1-9,internal,y,-5,Bed Zone,375,25.016677785190126
+C2-10-1-9,internal,y,-5,Wheelchair Zone,0,0.0
+C2-10-1-9,internal,y,-5,Transfer Zone,0,0.0
+C2-10-1-9,internal,y,-5,Outside,53,3.535690460306871
+C2-10-1-9,internal,y,5,Bed Zone,375,25.016677785190126
+C2-10-1-9,internal,y,5,Wheelchair Zone,0,0.0
+C2-10-1-9,internal,y,5,Transfer Zone,0,0.0
+C2-10-1-9,internal,y,5,Outside,53,3.535690460306871
+C2-10-1-9,internal,y,10,Bed Zone,375,25.016677785190126
+C2-10-1-9,internal,y,10,Wheelchair Zone,0,0.0
+C2-10-1-9,internal,y,10,Transfer Zone,0,0.0
+C2-10-1-9,internal,y,10,Outside,53,3.535690460306871
+C2-10-1-9,all_edges,x,-10,Bed Zone,375,25.016677785190126
+C2-10-1-9,all_edges,x,-10,Wheelchair Zone,0,0.0
+C2-10-1-9,all_edges,x,-10,Transfer Zone,0,0.0
+C2-10-1-9,all_edges,x,-10,Outside,53,3.535690460306871
+C2-10-1-9,all_edges,x,-5,Bed Zone,375,25.016677785190126
+C2-10-1-9,all_edges,x,-5,Wheelchair Zone,0,0.0
+C2-10-1-9,all_edges,x,-5,Transfer Zone,0,0.0
+C2-10-1-9,all_edges,x,-5,Outside,53,3.535690460306871
+C2-10-1-9,all_edges,x,5,Bed Zone,375,25.016677785190126
+C2-10-1-9,all_edges,x,5,Wheelchair Zone,0,0.0
+C2-10-1-9,all_edges,x,5,Transfer Zone,0,0.0
+C2-10-1-9,all_edges,x,5,Outside,53,3.535690460306871
+C2-10-1-9,all_edges,x,10,Bed Zone,375,25.016677785190126
+C2-10-1-9,all_edges,x,10,Wheelchair Zone,0,0.0
+C2-10-1-9,all_edges,x,10,Transfer Zone,0,0.0
+C2-10-1-9,all_edges,x,10,Outside,53,3.535690460306871
+C2-10-1-9,all_edges,y,-10,Bed Zone,22,1.467645096731154
+C2-10-1-9,all_edges,y,-10,Wheelchair Zone,0,0.0
+C2-10-1-9,all_edges,y,-10,Transfer Zone,0,0.0
+C2-10-1-9,all_edges,y,-10,Outside,406,27.084723148765843
+C2-10-1-9,all_edges,y,-5,Bed Zone,51,3.402268178785857
+C2-10-1-9,all_edges,y,-5,Wheelchair Zone,0,0.0
+C2-10-1-9,all_edges,y,-5,Transfer Zone,0,0.0
+C2-10-1-9,all_edges,y,-5,Outside,377,25.15010006671114
+C2-10-1-9,all_edges,y,5,Bed Zone,428,28.552368245496996
+C2-10-1-9,all_edges,y,5,Wheelchair Zone,0,0.0
+C2-10-1-9,all_edges,y,5,Transfer Zone,0,0.0
+C2-10-1-9,all_edges,y,5,Outside,0,0.0
+C2-10-1-9,all_edges,y,10,Bed Zone,428,28.552368245496996
+C2-10-1-9,all_edges,y,10,Wheelchair Zone,0,0.0
+C2-10-1-9,all_edges,y,10,Transfer Zone,0,0.0
+C2-10-1-9,all_edges,y,10,Outside,0,0.0
+C2-11-1-15,baseline,none,0,Bed Zone,212,14.161656646626586
+C2-11-1-15,baseline,none,0,Wheelchair Zone,0,0.0
+C2-11-1-15,baseline,none,0,Transfer Zone,0,0.0
+C2-11-1-15,baseline,none,0,Outside,105,7.014028056112224
+C2-11-1-15,internal,x,-10,Bed Zone,212,14.161656646626586
+C2-11-1-15,internal,x,-10,Wheelchair Zone,0,0.0
+C2-11-1-15,internal,x,-10,Transfer Zone,0,0.0
+C2-11-1-15,internal,x,-10,Outside,105,7.014028056112224
+C2-11-1-15,internal,x,-5,Bed Zone,212,14.161656646626586
+C2-11-1-15,internal,x,-5,Wheelchair Zone,0,0.0
+C2-11-1-15,internal,x,-5,Transfer Zone,0,0.0
+C2-11-1-15,internal,x,-5,Outside,105,7.014028056112224
+C2-11-1-15,internal,x,5,Bed Zone,212,14.161656646626586
+C2-11-1-15,internal,x,5,Wheelchair Zone,0,0.0
+C2-11-1-15,internal,x,5,Transfer Zone,0,0.0
+C2-11-1-15,internal,x,5,Outside,105,7.014028056112224
+C2-11-1-15,internal,x,10,Bed Zone,212,14.161656646626586
+C2-11-1-15,internal,x,10,Wheelchair Zone,0,0.0
+C2-11-1-15,internal,x,10,Transfer Zone,0,0.0
+C2-11-1-15,internal,x,10,Outside,105,7.014028056112224
+C2-11-1-15,internal,y,-10,Bed Zone,212,14.161656646626586
+C2-11-1-15,internal,y,-10,Wheelchair Zone,0,0.0
+C2-11-1-15,internal,y,-10,Transfer Zone,0,0.0
+C2-11-1-15,internal,y,-10,Outside,105,7.014028056112224
+C2-11-1-15,internal,y,-5,Bed Zone,212,14.161656646626586
+C2-11-1-15,internal,y,-5,Wheelchair Zone,0,0.0
+C2-11-1-15,internal,y,-5,Transfer Zone,0,0.0
+C2-11-1-15,internal,y,-5,Outside,105,7.014028056112224
+C2-11-1-15,internal,y,5,Bed Zone,212,14.161656646626586
+C2-11-1-15,internal,y,5,Wheelchair Zone,0,0.0
+C2-11-1-15,internal,y,5,Transfer Zone,0,0.0
+C2-11-1-15,internal,y,5,Outside,105,7.014028056112224
+C2-11-1-15,internal,y,10,Bed Zone,212,14.161656646626586
+C2-11-1-15,internal,y,10,Wheelchair Zone,0,0.0
+C2-11-1-15,internal,y,10,Transfer Zone,0,0.0
+C2-11-1-15,internal,y,10,Outside,105,7.014028056112224
+C2-11-1-15,all_edges,x,-10,Bed Zone,212,14.161656646626586
+C2-11-1-15,all_edges,x,-10,Wheelchair Zone,0,0.0
+C2-11-1-15,all_edges,x,-10,Transfer Zone,0,0.0
+C2-11-1-15,all_edges,x,-10,Outside,105,7.014028056112224
+C2-11-1-15,all_edges,x,-5,Bed Zone,212,14.161656646626586
+C2-11-1-15,all_edges,x,-5,Wheelchair Zone,0,0.0
+C2-11-1-15,all_edges,x,-5,Transfer Zone,0,0.0
+C2-11-1-15,all_edges,x,-5,Outside,105,7.014028056112224
+C2-11-1-15,all_edges,x,5,Bed Zone,212,14.161656646626586
+C2-11-1-15,all_edges,x,5,Wheelchair Zone,0,0.0
+C2-11-1-15,all_edges,x,5,Transfer Zone,0,0.0
+C2-11-1-15,all_edges,x,5,Outside,105,7.014028056112224
+C2-11-1-15,all_edges,x,10,Bed Zone,212,14.161656646626586
+C2-11-1-15,all_edges,x,10,Wheelchair Zone,0,0.0
+C2-11-1-15,all_edges,x,10,Transfer Zone,0,0.0
+C2-11-1-15,all_edges,x,10,Outside,105,7.014028056112224
+C2-11-1-15,all_edges,y,-10,Bed Zone,0,0.0
+C2-11-1-15,all_edges,y,-10,Wheelchair Zone,0,0.0
+C2-11-1-15,all_edges,y,-10,Transfer Zone,0,0.0
+C2-11-1-15,all_edges,y,-10,Outside,317,21.17568470273881
+C2-11-1-15,all_edges,y,-5,Bed Zone,2,0.1336005344021376
+C2-11-1-15,all_edges,y,-5,Wheelchair Zone,0,0.0
+C2-11-1-15,all_edges,y,-5,Transfer Zone,0,0.0
+C2-11-1-15,all_edges,y,-5,Outside,315,21.04208416833667
+C2-11-1-15,all_edges,y,5,Bed Zone,317,21.17568470273881
+C2-11-1-15,all_edges,y,5,Wheelchair Zone,0,0.0
+C2-11-1-15,all_edges,y,5,Transfer Zone,0,0.0
+C2-11-1-15,all_edges,y,5,Outside,0,0.0
+C2-11-1-15,all_edges,y,10,Bed Zone,317,21.17568470273881
+C2-11-1-15,all_edges,y,10,Wheelchair Zone,0,0.0
+C2-11-1-15,all_edges,y,10,Transfer Zone,0,0.0
+C2-11-1-15,all_edges,y,10,Outside,0,0.0
+C2-11-1-9,baseline,none,0,Bed Zone,51,3.402268178785857
+C2-11-1-9,baseline,none,0,Wheelchair Zone,0,0.0
+C2-11-1-9,baseline,none,0,Transfer Zone,0,0.0
+C2-11-1-9,baseline,none,0,Outside,2,0.133422281521014
+C2-11-1-9,internal,x,-10,Bed Zone,51,3.402268178785857
+C2-11-1-9,internal,x,-10,Wheelchair Zone,0,0.0
+C2-11-1-9,internal,x,-10,Transfer Zone,0,0.0
+C2-11-1-9,internal,x,-10,Outside,2,0.133422281521014
+C2-11-1-9,internal,x,-5,Bed Zone,51,3.402268178785857
+C2-11-1-9,internal,x,-5,Wheelchair Zone,0,0.0
+C2-11-1-9,internal,x,-5,Transfer Zone,0,0.0
+C2-11-1-9,internal,x,-5,Outside,2,0.133422281521014
+C2-11-1-9,internal,x,5,Bed Zone,51,3.402268178785857
+C2-11-1-9,internal,x,5,Wheelchair Zone,0,0.0
+C2-11-1-9,internal,x,5,Transfer Zone,0,0.0
+C2-11-1-9,internal,x,5,Outside,2,0.133422281521014
+C2-11-1-9,internal,x,10,Bed Zone,51,3.402268178785857
+C2-11-1-9,internal,x,10,Wheelchair Zone,0,0.0
+C2-11-1-9,internal,x,10,Transfer Zone,0,0.0
+C2-11-1-9,internal,x,10,Outside,2,0.133422281521014
+C2-11-1-9,internal,y,-10,Bed Zone,51,3.402268178785857
+C2-11-1-9,internal,y,-10,Wheelchair Zone,0,0.0
+C2-11-1-9,internal,y,-10,Transfer Zone,0,0.0
+C2-11-1-9,internal,y,-10,Outside,2,0.133422281521014
+C2-11-1-9,internal,y,-5,Bed Zone,51,3.402268178785857
+C2-11-1-9,internal,y,-5,Wheelchair Zone,0,0.0
+C2-11-1-9,internal,y,-5,Transfer Zone,0,0.0
+C2-11-1-9,internal,y,-5,Outside,2,0.133422281521014
+C2-11-1-9,internal,y,5,Bed Zone,51,3.402268178785857
+C2-11-1-9,internal,y,5,Wheelchair Zone,0,0.0
+C2-11-1-9,internal,y,5,Transfer Zone,0,0.0
+C2-11-1-9,internal,y,5,Outside,2,0.133422281521014
+C2-11-1-9,internal,y,10,Bed Zone,51,3.402268178785857
+C2-11-1-9,internal,y,10,Wheelchair Zone,0,0.0
+C2-11-1-9,internal,y,10,Transfer Zone,0,0.0
+C2-11-1-9,internal,y,10,Outside,2,0.133422281521014
+C2-11-1-9,all_edges,x,-10,Bed Zone,51,3.402268178785857
+C2-11-1-9,all_edges,x,-10,Wheelchair Zone,0,0.0
+C2-11-1-9,all_edges,x,-10,Transfer Zone,0,0.0
+C2-11-1-9,all_edges,x,-10,Outside,2,0.133422281521014
+C2-11-1-9,all_edges,x,-5,Bed Zone,51,3.402268178785857
+C2-11-1-9,all_edges,x,-5,Wheelchair Zone,0,0.0
+C2-11-1-9,all_edges,x,-5,Transfer Zone,0,0.0
+C2-11-1-9,all_edges,x,-5,Outside,2,0.133422281521014
+C2-11-1-9,all_edges,x,5,Bed Zone,51,3.402268178785857
+C2-11-1-9,all_edges,x,5,Wheelchair Zone,0,0.0
+C2-11-1-9,all_edges,x,5,Transfer Zone,0,0.0
+C2-11-1-9,all_edges,x,5,Outside,2,0.133422281521014
+C2-11-1-9,all_edges,x,10,Bed Zone,51,3.402268178785857
+C2-11-1-9,all_edges,x,10,Wheelchair Zone,0,0.0
+C2-11-1-9,all_edges,x,10,Transfer Zone,0,0.0
+C2-11-1-9,all_edges,x,10,Outside,2,0.133422281521014
+C2-11-1-9,all_edges,y,-10,Bed Zone,0,0.0
+C2-11-1-9,all_edges,y,-10,Wheelchair Zone,0,0.0
+C2-11-1-9,all_edges,y,-10,Transfer Zone,0,0.0
+C2-11-1-9,all_edges,y,-10,Outside,53,3.535690460306871
+C2-11-1-9,all_edges,y,-5,Bed Zone,0,0.0
+C2-11-1-9,all_edges,y,-5,Wheelchair Zone,0,0.0
+C2-11-1-9,all_edges,y,-5,Transfer Zone,0,0.0
+C2-11-1-9,all_edges,y,-5,Outside,53,3.535690460306871
+C2-11-1-9,all_edges,y,5,Bed Zone,53,3.535690460306871
+C2-11-1-9,all_edges,y,5,Wheelchair Zone,0,0.0
+C2-11-1-9,all_edges,y,5,Transfer Zone,0,0.0
+C2-11-1-9,all_edges,y,5,Outside,0,0.0
+C2-11-1-9,all_edges,y,10,Bed Zone,53,3.535690460306871
+C2-11-1-9,all_edges,y,10,Wheelchair Zone,0,0.0
+C2-11-1-9,all_edges,y,10,Transfer Zone,0,0.0
+C2-11-1-9,all_edges,y,10,Outside,0,0.0
+C2-13-1-15,baseline,none,0,Bed Zone,343,22.866666666666667
+C2-13-1-15,baseline,none,0,Wheelchair Zone,0,0.0
+C2-13-1-15,baseline,none,0,Transfer Zone,0,0.0
+C2-13-1-15,baseline,none,0,Outside,104,6.933333333333334
+C2-13-1-15,internal,x,-10,Bed Zone,343,22.866666666666667
+C2-13-1-15,internal,x,-10,Wheelchair Zone,0,0.0
+C2-13-1-15,internal,x,-10,Transfer Zone,0,0.0
+C2-13-1-15,internal,x,-10,Outside,104,6.933333333333334
+C2-13-1-15,internal,x,-5,Bed Zone,343,22.866666666666667
+C2-13-1-15,internal,x,-5,Wheelchair Zone,0,0.0
+C2-13-1-15,internal,x,-5,Transfer Zone,0,0.0
+C2-13-1-15,internal,x,-5,Outside,104,6.933333333333334
+C2-13-1-15,internal,x,5,Bed Zone,343,22.866666666666667
+C2-13-1-15,internal,x,5,Wheelchair Zone,0,0.0
+C2-13-1-15,internal,x,5,Transfer Zone,0,0.0
+C2-13-1-15,internal,x,5,Outside,104,6.933333333333334
+C2-13-1-15,internal,x,10,Bed Zone,343,22.866666666666667
+C2-13-1-15,internal,x,10,Wheelchair Zone,0,0.0
+C2-13-1-15,internal,x,10,Transfer Zone,0,0.0
+C2-13-1-15,internal,x,10,Outside,104,6.933333333333334
+C2-13-1-15,internal,y,-10,Bed Zone,343,22.866666666666667
+C2-13-1-15,internal,y,-10,Wheelchair Zone,0,0.0
+C2-13-1-15,internal,y,-10,Transfer Zone,0,0.0
+C2-13-1-15,internal,y,-10,Outside,104,6.933333333333334
+C2-13-1-15,internal,y,-5,Bed Zone,343,22.866666666666667
+C2-13-1-15,internal,y,-5,Wheelchair Zone,0,0.0
+C2-13-1-15,internal,y,-5,Transfer Zone,0,0.0
+C2-13-1-15,internal,y,-5,Outside,104,6.933333333333334
+C2-13-1-15,internal,y,5,Bed Zone,343,22.866666666666667
+C2-13-1-15,internal,y,5,Wheelchair Zone,0,0.0
+C2-13-1-15,internal,y,5,Transfer Zone,0,0.0
+C2-13-1-15,internal,y,5,Outside,104,6.933333333333334
+C2-13-1-15,internal,y,10,Bed Zone,343,22.866666666666667
+C2-13-1-15,internal,y,10,Wheelchair Zone,0,0.0
+C2-13-1-15,internal,y,10,Transfer Zone,0,0.0
+C2-13-1-15,internal,y,10,Outside,104,6.933333333333334
+C2-13-1-15,all_edges,x,-10,Bed Zone,343,22.866666666666667
+C2-13-1-15,all_edges,x,-10,Wheelchair Zone,0,0.0
+C2-13-1-15,all_edges,x,-10,Transfer Zone,0,0.0
+C2-13-1-15,all_edges,x,-10,Outside,104,6.933333333333334
+C2-13-1-15,all_edges,x,-5,Bed Zone,343,22.866666666666667
+C2-13-1-15,all_edges,x,-5,Wheelchair Zone,0,0.0
+C2-13-1-15,all_edges,x,-5,Transfer Zone,0,0.0
+C2-13-1-15,all_edges,x,-5,Outside,104,6.933333333333334
+C2-13-1-15,all_edges,x,5,Bed Zone,343,22.866666666666667
+C2-13-1-15,all_edges,x,5,Wheelchair Zone,0,0.0
+C2-13-1-15,all_edges,x,5,Transfer Zone,0,0.0
+C2-13-1-15,all_edges,x,5,Outside,104,6.933333333333334
+C2-13-1-15,all_edges,x,10,Bed Zone,343,22.866666666666667
+C2-13-1-15,all_edges,x,10,Wheelchair Zone,0,0.0
+C2-13-1-15,all_edges,x,10,Transfer Zone,0,0.0
+C2-13-1-15,all_edges,x,10,Outside,104,6.933333333333334
+C2-13-1-15,all_edges,y,-10,Bed Zone,0,0.0
+C2-13-1-15,all_edges,y,-10,Wheelchair Zone,0,0.0
+C2-13-1-15,all_edges,y,-10,Transfer Zone,0,0.0
+C2-13-1-15,all_edges,y,-10,Outside,447,29.8
+C2-13-1-15,all_edges,y,-5,Bed Zone,1,0.06666666666666667
+C2-13-1-15,all_edges,y,-5,Wheelchair Zone,0,0.0
+C2-13-1-15,all_edges,y,-5,Transfer Zone,0,0.0
+C2-13-1-15,all_edges,y,-5,Outside,446,29.733333333333334
+C2-13-1-15,all_edges,y,5,Bed Zone,447,29.8
+C2-13-1-15,all_edges,y,5,Wheelchair Zone,0,0.0
+C2-13-1-15,all_edges,y,5,Transfer Zone,0,0.0
+C2-13-1-15,all_edges,y,5,Outside,0,0.0
+C2-13-1-15,all_edges,y,10,Bed Zone,447,29.8
+C2-13-1-15,all_edges,y,10,Wheelchair Zone,0,0.0
+C2-13-1-15,all_edges,y,10,Transfer Zone,0,0.0
+C2-13-1-15,all_edges,y,10,Outside,0,0.0
+C2-13-1-9,baseline,none,0,Bed Zone,114,7.6
+C2-13-1-9,baseline,none,0,Wheelchair Zone,0,0.0
+C2-13-1-9,baseline,none,0,Transfer Zone,0,0.0
+C2-13-1-9,baseline,none,0,Outside,63,4.2
+C2-13-1-9,internal,x,-10,Bed Zone,114,7.6
+C2-13-1-9,internal,x,-10,Wheelchair Zone,0,0.0
+C2-13-1-9,internal,x,-10,Transfer Zone,0,0.0
+C2-13-1-9,internal,x,-10,Outside,63,4.2
+C2-13-1-9,internal,x,-5,Bed Zone,114,7.6
+C2-13-1-9,internal,x,-5,Wheelchair Zone,0,0.0
+C2-13-1-9,internal,x,-5,Transfer Zone,0,0.0
+C2-13-1-9,internal,x,-5,Outside,63,4.2
+C2-13-1-9,internal,x,5,Bed Zone,114,7.6
+C2-13-1-9,internal,x,5,Wheelchair Zone,0,0.0
+C2-13-1-9,internal,x,5,Transfer Zone,0,0.0
+C2-13-1-9,internal,x,5,Outside,63,4.2
+C2-13-1-9,internal,x,10,Bed Zone,114,7.6
+C2-13-1-9,internal,x,10,Wheelchair Zone,0,0.0
+C2-13-1-9,internal,x,10,Transfer Zone,0,0.0
+C2-13-1-9,internal,x,10,Outside,63,4.2
+C2-13-1-9,internal,y,-10,Bed Zone,114,7.6
+C2-13-1-9,internal,y,-10,Wheelchair Zone,0,0.0
+C2-13-1-9,internal,y,-10,Transfer Zone,0,0.0
+C2-13-1-9,internal,y,-10,Outside,63,4.2
+C2-13-1-9,internal,y,-5,Bed Zone,114,7.6
+C2-13-1-9,internal,y,-5,Wheelchair Zone,0,0.0
+C2-13-1-9,internal,y,-5,Transfer Zone,0,0.0
+C2-13-1-9,internal,y,-5,Outside,63,4.2
+C2-13-1-9,internal,y,5,Bed Zone,114,7.6
+C2-13-1-9,internal,y,5,Wheelchair Zone,0,0.0
+C2-13-1-9,internal,y,5,Transfer Zone,0,0.0
+C2-13-1-9,internal,y,5,Outside,63,4.2
+C2-13-1-9,internal,y,10,Bed Zone,114,7.6
+C2-13-1-9,internal,y,10,Wheelchair Zone,0,0.0
+C2-13-1-9,internal,y,10,Transfer Zone,0,0.0
+C2-13-1-9,internal,y,10,Outside,63,4.2
+C2-13-1-9,all_edges,x,-10,Bed Zone,114,7.6
+C2-13-1-9,all_edges,x,-10,Wheelchair Zone,0,0.0
+C2-13-1-9,all_edges,x,-10,Transfer Zone,0,0.0
+C2-13-1-9,all_edges,x,-10,Outside,63,4.2
+C2-13-1-9,all_edges,x,-5,Bed Zone,114,7.6
+C2-13-1-9,all_edges,x,-5,Wheelchair Zone,0,0.0
+C2-13-1-9,all_edges,x,-5,Transfer Zone,0,0.0
+C2-13-1-9,all_edges,x,-5,Outside,63,4.2
+C2-13-1-9,all_edges,x,5,Bed Zone,114,7.6
+C2-13-1-9,all_edges,x,5,Wheelchair Zone,0,0.0
+C2-13-1-9,all_edges,x,5,Transfer Zone,0,0.0
+C2-13-1-9,all_edges,x,5,Outside,63,4.2
+C2-13-1-9,all_edges,x,10,Bed Zone,114,7.6
+C2-13-1-9,all_edges,x,10,Wheelchair Zone,0,0.0
+C2-13-1-9,all_edges,x,10,Transfer Zone,0,0.0
+C2-13-1-9,all_edges,x,10,Outside,63,4.2
+C2-13-1-9,all_edges,y,-10,Bed Zone,0,0.0
+C2-13-1-9,all_edges,y,-10,Wheelchair Zone,0,0.0
+C2-13-1-9,all_edges,y,-10,Transfer Zone,0,0.0
+C2-13-1-9,all_edges,y,-10,Outside,177,11.8
+C2-13-1-9,all_edges,y,-5,Bed Zone,1,0.06666666666666667
+C2-13-1-9,all_edges,y,-5,Wheelchair Zone,0,0.0
+C2-13-1-9,all_edges,y,-5,Transfer Zone,0,0.0
+C2-13-1-9,all_edges,y,-5,Outside,176,11.733333333333333
+C2-13-1-9,all_edges,y,5,Bed Zone,177,11.8
+C2-13-1-9,all_edges,y,5,Wheelchair Zone,0,0.0
+C2-13-1-9,all_edges,y,5,Transfer Zone,0,0.0
+C2-13-1-9,all_edges,y,5,Outside,0,0.0
+C2-13-1-9,all_edges,y,10,Bed Zone,177,11.8
+C2-13-1-9,all_edges,y,10,Wheelchair Zone,0,0.0
+C2-13-1-9,all_edges,y,10,Transfer Zone,0,0.0
+C2-13-1-9,all_edges,y,10,Outside,0,0.0

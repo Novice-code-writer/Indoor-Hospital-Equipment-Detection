@@ -1,0 +1,71 @@
+{
+  "B0_half": {
+    "source_run": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\matched_detection\\20261020_115646\\B0_half",
+    "source_weights": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\matched_detection\\20261020_115646\\B0_half\\weights\\best.pt",
+    "frozen_weights": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\matched_detection\\20261020_115646\\frozen_weights\\B0_half_best.pt",
+    "sha256": "2d8a5bcf61eac4436770e572790f3960cab7c5dba66162dd8a4ce0615263b8a0",
+    "best_epoch": 89,
+    "training_validation": {
+      "epoch": "89",
+      "train/box_loss": "1.1903",
+      "train/cls_loss": "1.5392",
+      "train/dfl_loss": "1.2403",
+      "metrics/precision(B)": "0.50999",
+      "metrics/recall(B)": "0.41142",
+      "metrics/mAP50(B)": "0.40581",
+      "metrics/mAP50-95(B)": "0.2573",
+      "val/box_loss": "1.3192",
+      "val/cls_loss": "1.738",
+      "val/dfl_loss": "1.3121",
+      "lr/pg0": "0.00044761",
+      "lr/pg1": "0.00044761",
+      "lr/pg2": "0.00044761"
+    }
+  },
+  "A2": {
+    "source_run": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\formal\\A2_formal_seed42_20261016_191506",
+    "source_weights": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\formal\\A2_formal_seed42_20261016_191506\\weights\\best.pt",
+    "frozen_weights": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\matched_detection\\20261020_115646\\frozen_weights\\A2_best.pt",
+    "sha256": "3ce41eee442f4c1a1a2445d34d530d1f789f9c5aac41b2fb33a8e542c5c90fe5",
+    "best_epoch": 88,
+    "training_validation": {
+      "epoch": "88",
+      "train/box_loss": "1.3832",
+      "train/cls_loss": "2.0046",
+      "train/dfl_loss": "1.4662",
+      "metrics/precision(B)": "0.40399",
+      "metrics/recall(B)": "0.34846",
+      "metrics/mAP50(B)": "0.31755",
+      "metrics/mAP50-95(B)": "0.18717",
+      "val/box_loss": "1.5099",
+      "val/cls_loss": "2.1691",
+      "val/dfl_loss": "1.5464",
+      "lr/pg0": "0.00050711",
+      "lr/pg1": "0.00050711",
+      "lr/pg2": "0.00050711"
+    }
+  },
+  "A4": {
+    "source_run": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\formal\\A4_formal_seed42_20261017_170730",
+    "source_weights": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\formal\\A4_formal_seed42_20261017_170730\\weights\\best.pt",
+    "frozen_weights": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\matched_detection\\20261020_115646\\frozen_weights\\A4_best.pt",
+    "sha256": "cf1b46593a0b6f85ed06c25c02c49dcb10fca6bb6b8ef2ab8d368420b819c585",
+    "best_epoch": 89,
+    "training_validation": {
+      "epoch": "89",
+      "train/box_loss": "2.0914",
+      "train/cls_loss": "2.7415",
+      "train/dfl_loss": "2.0651",
+      "metrics/precision(B)": "0.39481",
+      "metrics/recall(B)": "0.34378",
+      "metrics/mAP50(B)": "0.3183",
+      "metrics/mAP50-95(B)": "0.18276",
+      "val/box_loss": "2.2768",
+      "val/cls_loss": "3.0299",
+      "val/dfl_loss": "2.2045",
+      "lr/pg0": "0.00044761",
+      "lr/pg1": "0.00044761",
+      "lr/pg2": "0.00044761"
+    }
+  }
+}

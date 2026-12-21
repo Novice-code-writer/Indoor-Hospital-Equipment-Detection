@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-10-20T14:46:24.976654+00:00",
+  "selection_sha256": "7bd21d48788ad848dd27a7c37a4adb4a2b9f7346e5242df449b147134b321c5c",
+  "regions_sha256": "b94a07f12a5e79ce80e65acd39d6d5972cda8d9fc10d0b36c922c1b0e5c412b4",
+  "prediction_seen_at_selection": false,
+  "stop_rule": "one 200-frame smoke per video; zero wheelchair detections => no full run, no retry on different window",
+  "benchmark_clip": "13-1-9_2_rgb",
+  "benchmark_frames": "1..200",
+  "benchmark_precision": "FP32 on CPU and GPU",
+  "full_gate": "both classes >=15-frame continuous track AND wheelchair detection>0; lifecycle resets per clip",
+  "pre_prediction_visual_revision": "OT13 Task9 shifted 240–270 to 260–290 after inspecting unpredicted source images; initial registration archived"
+}

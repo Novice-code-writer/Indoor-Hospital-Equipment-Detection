@@ -1,0 +1,91 @@
+﻿model,split,class_id,class_name,scale,GT,TP,Recall,confidence,matching_iou
+B0_half,val,21,Hospital bed,Small,13,5,0.38461538461538464,0.25,0.5
+B0_half,val,21,Hospital bed,Medium,53,17,0.32075471698113206,0.25,0.5
+B0_half,val,21,Hospital bed,Large,242,196,0.8099173553719008,0.25,0.5
+B0_half,val,2,Bedside monitor,Small,311,187,0.6012861736334405,0.25,0.5
+B0_half,val,2,Bedside monitor,Medium,162,119,0.7345679012345679,0.25,0.5
+B0_half,val,2,Bedside monitor,Large,16,11,0.6875,0.25,0.5
+B0_half,val,24,Infusion pump,Small,45,19,0.4222222222222222,0.25,0.5
+B0_half,val,24,Infusion pump,Medium,18,14,0.7777777777777778,0.25,0.5
+B0_half,val,24,Infusion pump,Large,1,1,1.0,0.25,0.5
+B0_half,val,52,Ventilator,Small,1,0,0.0,0.25,0.5
+B0_half,val,52,Ventilator,Medium,24,3,0.125,0.25,0.5
+B0_half,val,52,Ventilator,Large,31,22,0.7096774193548387,0.25,0.5
+B0_half,val,55,Wheelchair,Small,3,0,0.0,0.25,0.5
+B0_half,val,55,Wheelchair,Medium,2,0,0.0,0.25,0.5
+B0_half,val,55,Wheelchair,Large,5,3,0.6,0.25,0.5
+A2,val,21,Hospital bed,Small,13,6,0.46153846153846156,0.25,0.5
+A2,val,21,Hospital bed,Medium,53,22,0.41509433962264153,0.25,0.5
+A2,val,21,Hospital bed,Large,242,194,0.8016528925619835,0.25,0.5
+A2,val,2,Bedside monitor,Small,311,176,0.5659163987138264,0.25,0.5
+A2,val,2,Bedside monitor,Medium,162,122,0.7530864197530864,0.25,0.5
+A2,val,2,Bedside monitor,Large,16,8,0.5,0.25,0.5
+A2,val,24,Infusion pump,Small,45,14,0.3111111111111111,0.25,0.5
+A2,val,24,Infusion pump,Medium,18,11,0.6111111111111112,0.25,0.5
+A2,val,24,Infusion pump,Large,1,1,1.0,0.25,0.5
+A2,val,52,Ventilator,Small,1,0,0.0,0.25,0.5
+A2,val,52,Ventilator,Medium,24,3,0.125,0.25,0.5
+A2,val,52,Ventilator,Large,31,12,0.3870967741935484,0.25,0.5
+A2,val,55,Wheelchair,Small,3,0,0.0,0.25,0.5
+A2,val,55,Wheelchair,Medium,2,0,0.0,0.25,0.5
+A2,val,55,Wheelchair,Large,5,3,0.6,0.25,0.5
+A4,val,21,Hospital bed,Small,13,6,0.46153846153846156,0.25,0.5
+A4,val,21,Hospital bed,Medium,53,29,0.5471698113207547,0.25,0.5
+A4,val,21,Hospital bed,Large,242,190,0.7851239669421488,0.25,0.5
+A4,val,2,Bedside monitor,Small,311,202,0.6495176848874598,0.25,0.5
+A4,val,2,Bedside monitor,Medium,162,121,0.7469135802469136,0.25,0.5
+A4,val,2,Bedside monitor,Large,16,6,0.375,0.25,0.5
+A4,val,24,Infusion pump,Small,45,20,0.4444444444444444,0.25,0.5
+A4,val,24,Infusion pump,Medium,18,14,0.7777777777777778,0.25,0.5
+A4,val,24,Infusion pump,Large,1,1,1.0,0.25,0.5
+A4,val,52,Ventilator,Small,1,0,0.0,0.25,0.5
+A4,val,52,Ventilator,Medium,24,3,0.125,0.25,0.5
+A4,val,52,Ventilator,Large,31,14,0.45161290322580644,0.25,0.5
+A4,val,55,Wheelchair,Small,3,0,0.0,0.25,0.5
+A4,val,55,Wheelchair,Medium,2,0,0.0,0.25,0.5
+A4,val,55,Wheelchair,Large,5,3,0.6,0.25,0.5
+B0_half,test,21,Hospital bed,Small,7,1,0.14285714285714285,0.25,0.5
+B0_half,test,21,Hospital bed,Medium,26,10,0.38461538461538464,0.25,0.5
+B0_half,test,21,Hospital bed,Large,134,109,0.8134328358208955,0.25,0.5
+B0_half,test,2,Bedside monitor,Small,154,97,0.6298701298701299,0.25,0.5
+B0_half,test,2,Bedside monitor,Medium,85,62,0.7294117647058823,0.25,0.5
+B0_half,test,2,Bedside monitor,Large,20,13,0.65,0.25,0.5
+B0_half,test,24,Infusion pump,Small,20,9,0.45,0.25,0.5
+B0_half,test,24,Infusion pump,Medium,13,9,0.6923076923076923,0.25,0.5
+B0_half,test,24,Infusion pump,Large,2,1,0.5,0.25,0.5
+B0_half,test,52,Ventilator,Small,2,0,0.0,0.25,0.5
+B0_half,test,52,Ventilator,Medium,13,6,0.46153846153846156,0.25,0.5
+B0_half,test,52,Ventilator,Large,25,11,0.44,0.25,0.5
+B0_half,test,55,Wheelchair,Small,0,0,,0.25,0.5
+B0_half,test,55,Wheelchair,Medium,1,1,1.0,0.25,0.5
+B0_half,test,55,Wheelchair,Large,2,1,0.5,0.25,0.5
+A2,test,21,Hospital bed,Small,7,1,0.14285714285714285,0.25,0.5
+A2,test,21,Hospital bed,Medium,26,4,0.15384615384615385,0.25,0.5
+A2,test,21,Hospital bed,Large,134,112,0.835820895522388,0.25,0.5
+A2,test,2,Bedside monitor,Small,154,97,0.6298701298701299,0.25,0.5
+A2,test,2,Bedside monitor,Medium,85,63,0.7411764705882353,0.25,0.5
+A2,test,2,Bedside monitor,Large,20,11,0.55,0.25,0.5
+A2,test,24,Infusion pump,Small,20,7,0.35,0.25,0.5
+A2,test,24,Infusion pump,Medium,13,8,0.6153846153846154,0.25,0.5
+A2,test,24,Infusion pump,Large,2,0,0.0,0.25,0.5
+A2,test,52,Ventilator,Small,2,0,0.0,0.25,0.5
+A2,test,52,Ventilator,Medium,13,4,0.3076923076923077,0.25,0.5
+A2,test,52,Ventilator,Large,25,4,0.16,0.25,0.5
+A2,test,55,Wheelchair,Small,0,0,,0.25,0.5
+A2,test,55,Wheelchair,Medium,1,0,0.0,0.25,0.5
+A2,test,55,Wheelchair,Large,2,0,0.0,0.25,0.5
+A4,test,21,Hospital bed,Small,7,1,0.14285714285714285,0.25,0.5
+A4,test,21,Hospital bed,Medium,26,7,0.2692307692307692,0.25,0.5
+A4,test,21,Hospital bed,Large,134,110,0.8208955223880597,0.25,0.5
+A4,test,2,Bedside monitor,Small,154,117,0.7597402597402597,0.25,0.5
+A4,test,2,Bedside monitor,Medium,85,64,0.7529411764705882,0.25,0.5
+A4,test,2,Bedside monitor,Large,20,11,0.55,0.25,0.5
+A4,test,24,Infusion pump,Small,20,11,0.55,0.25,0.5
+A4,test,24,Infusion pump,Medium,13,9,0.6923076923076923,0.25,0.5
+A4,test,24,Infusion pump,Large,2,0,0.0,0.25,0.5
+A4,test,52,Ventilator,Small,2,0,0.0,0.25,0.5
+A4,test,52,Ventilator,Medium,13,3,0.23076923076923078,0.25,0.5
+A4,test,52,Ventilator,Large,25,3,0.12,0.25,0.5
+A4,test,55,Wheelchair,Small,0,0,,0.25,0.5
+A4,test,55,Wheelchair,Medium,1,0,0.0,0.25,0.5
+A4,test,55,Wheelchair,Large,2,0,0.0,0.25,0.5

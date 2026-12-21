@@ -1,0 +1,8 @@
+﻿disposition,count,candidate_TP,returned,not_returned
+confirm,3,3,3,0
+high_update,71,63,71,0
+initialize_tentative,3,3,0,3
+low_update,121,78,121,0
+new_threshold_rejected,30,13,0,30
+reactivate,2,0,2,0
+unassociated_low,919,469,0,919

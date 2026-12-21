@@ -1,0 +1,5 @@
+﻿clip_id,class_id,track_id,region,current_region,stay_frames,stay_seconds,region_switch_count,first_enter_time,last_leave_time,departure_censored
+13-1-9_2_rgb,0,1000001,Bed Zone,Outside,114,7.6,7,0.0,8.333333333333334,False
+13-1-9_2_rgb,0,1000001,Wheelchair Zone,Outside,0,0.0,7,,,True
+13-1-9_2_rgb,0,1000001,Transfer Zone,Outside,0,0.0,7,,,True
+13-1-9_2_rgb,0,1000001,Outside,Outside,63,4.2,7,6.066666666666666,,True

@@ -1,0 +1,7 @@
+﻿-r requirements.txt
+ultralytics==8.3.0
+opencv-python==4.10.0.84
+pandas==2.2.3
+seaborn==0.13.2
+psutil==6.0.0
+lapx==0.5.11

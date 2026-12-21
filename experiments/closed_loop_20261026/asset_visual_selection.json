@@ -1,0 +1,44 @@
+{
+  "reviewer": "assistant visual source-crop inspection before model prediction",
+  "time": "2026-10-26T15:00:05.038853+08:00",
+  "bed_instances": [
+    {
+      "image": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\images\\image_3709_jpg.rf.9452f89b51c977c1fed5a4e7ce6d6d75.jpg",
+      "line": 3,
+      "bbox": [
+        0.341015625,
+        0.6291666666666667,
+        0.68203125,
+        0.7388888888888889
+      ],
+      "area": 0.5039453125,
+      "index": 37,
+      "pixel_bbox": [
+        0,
+        186,
+        873,
+        719
+      ]
+    },
+    {
+      "image": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\train\\images\\image_404_jpg.rf.301f504c5ba6ae73753a70af6b5ce3ec.jpg",
+      "line": 24,
+      "bbox": [
+        0.5317391304347826,
+        0.7035225048923679,
+        0.8208695652173913,
+        0.5916503587736465
+      ],
+      "area": 0.48566777276723677,
+      "index": 44,
+      "pixel_bbox": [
+        279,
+        625,
+        2167,
+        1532
+      ]
+    }
+  ],
+  "reason": "initial top-area crops showed face/patient rather than visible bed outline; select empty beds with observable bed geometry, no detector scores used",
+  "wheelchair_policy": "unchanged deterministic candidates"
+}

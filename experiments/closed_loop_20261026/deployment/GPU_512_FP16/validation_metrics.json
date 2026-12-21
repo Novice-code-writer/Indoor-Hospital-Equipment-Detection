@@ -1,0 +1,11 @@
+{
+  "validation_images": 882,
+  "GT_boxes": 10195,
+  "mAP50": 0.31146777748530946,
+  "mAP50_95": 0.18086741258905417,
+  "precision": 0.43745539095564895,
+  "recall": 0.3340000928630573,
+  "actual_fp16": true,
+  "Test_used": false,
+  "data": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\data.yaml"
+}

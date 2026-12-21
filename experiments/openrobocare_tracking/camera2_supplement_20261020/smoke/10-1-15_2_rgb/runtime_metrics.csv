@@ -1,0 +1,2 @@
+﻿clip_id,device,frames,detection_fps,tracking_fps,end_to_end_fps,mean_latency_ms,p50_latency_ms,p95_latency_ms,input_resolution,imgsz,precision,batch,warmup_frames,input_fps,timing_scope
+10-1-15_2_rgb,0,200,11.303076598316862,516.3334342845516,8.274348776034543,120.85543250199407,103.48604997852817,175.0770149810705,640x480,640,FP32,1,5,14.99,PNG read/decode + detection/D2H + class-separated trackers + region lookup + one overlay/video write

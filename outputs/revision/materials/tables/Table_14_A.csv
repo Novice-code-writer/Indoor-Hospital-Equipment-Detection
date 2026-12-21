@@ -1,0 +1,5 @@
+﻿Stage,Observations,Matched GT,FP,FN,Coverage (%)
+Saved candidates,1149,629,520,1486,29.739952718676122
+Score-eligible candidates,1149,629,520,1486,29.739952718676122
+Updated or initialized states,200,176,24,1939,8.321513002364066
+Confirmed returned tracks,197,173,24,1942,8.17966903073286

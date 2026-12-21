@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "epochs": 2,
+  "training_images": 32,
+  "validation_images": 24,
+  "checkpoint_reload": true,
+  "real_image_inference": true,
+  "research_result": false
+}

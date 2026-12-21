@@ -1,0 +1,5 @@
+Figure Q1. Tracking and region-assignment metrics under the three Q candidate-input conditions. (a) Identity F1; (b) HOTA; (c) strict region accuracy over all 2,115 visible GT observations. All conditions share the six sequences and tracking parameters. Input construction and scope are specified in protocol_results_interpretation.md.
+
+Figure Q2. Observation coverage and identity-region dwell error. (a) Candidate matching, returned-track matching and correct region assignment, each normalized by 2,115 visible GT observations. Markers distinguish the three input conditions. (b) Full-GT and Visible-GT dwell MAE across 36 identity-region cells. The dotted reference denotes the 4.000-s Full-GT zero-observation result.
+
+Table Q8. Compact end-to-end comparison for the Q candidate-input conditions. Higher IDF1, HOTA, track coverage, strict region accuracy and event recall indicate better performance; lower dwell MAE indicates smaller error. Track coverage requires at least one eligible observation per GT trajectory. Ratios in this table are percentages; dwell errors are in seconds. Complete counts and denominators are retained in Tables Q2–Q5.

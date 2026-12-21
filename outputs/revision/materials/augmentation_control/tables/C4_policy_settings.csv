@@ -1,0 +1,4 @@
+﻿policy,tile_side,output_side,scale_min,scale_max,crop_probability,crop_side
+G,320,640,0.5,1.5,0,0
+C,320,640,0.5,1.5,0.5,320
+S,320,640,0.85,1.15,0,0

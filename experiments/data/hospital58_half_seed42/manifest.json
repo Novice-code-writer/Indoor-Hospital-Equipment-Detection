@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "algorithm": "two-fold iterative multilabel stratification with class-coverage repair",
+  "full_train_images": 3091,
+  "selected_train_images": 1546,
+  "fraction": 0.5001617599482369,
+  "full_train_boxes": 36383,
+  "selected_train_boxes": 18203,
+  "observed_train_classes": 56,
+  "selected_train_classes": 56,
+  "validation_images": 882,
+  "test_images": 442,
+  "validation_subset_changed": false,
+  "test_subset_changed": false,
+  "image_or_label_files_modified": false,
+  "train_list_sha256": "d2ba9f416e76971c418bb51e17ce8eff02b7242d1c094c6da54a1ae5264c5814",
+  "yaml_sha256": "0459f747cd57f62009c3e26a919a71eb6efa58b743134b0187023567777cef52",
+  "B0_training_data": "full 3091 images; reference only, not a matched-data architecture ablation",
+  "A2_initialization": "restart from official COCO checkpoint; prior full-data 6 epochs archived",
+  "A4_initialization": "independent official COCO checkpoint; complete model required"
+}

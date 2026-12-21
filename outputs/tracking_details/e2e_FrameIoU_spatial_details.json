@@ -1,0 +1,272 @@
+{
+  "S01": {
+    "GT_tracks": 2,
+    "matched_GT_tracks": 0,
+    "matched_GT_boxes": 0,
+    "GT_boxes": 360,
+    "region_correct": 0,
+    "GT_switches": 4,
+    "predicted_switches": 0,
+    "correct_switches": 0,
+    "dwell_absolute_error_sum": 24.0,
+    "visible_dwell_absolute_error_sum": 24.0,
+    "dwell_cells": 6,
+    "ID_mapping": {},
+    "true_events": [
+      [
+        1,
+        "Zone A",
+        "Transfer Zone",
+        62
+      ],
+      [
+        1,
+        "Transfer Zone",
+        "Zone B",
+        120
+      ],
+      [
+        2,
+        "Zone B",
+        "Transfer Zone",
+        62
+      ],
+      [
+        2,
+        "Transfer Zone",
+        "Zone A",
+        120
+      ]
+    ],
+    "predicted_events": []
+  },
+  "S02": {
+    "GT_tracks": 2,
+    "matched_GT_tracks": 1,
+    "matched_GT_boxes": 120,
+    "GT_boxes": 360,
+    "region_correct": 117,
+    "GT_switches": 4,
+    "predicted_switches": 2,
+    "correct_switches": 1,
+    "dwell_absolute_error_sum": 19.133333333333333,
+    "visible_dwell_absolute_error_sum": 19.133333333333333,
+    "dwell_cells": 6,
+    "ID_mapping": {
+      "21000001": 1
+    },
+    "true_events": [
+      [
+        1,
+        "Zone A",
+        "Transfer Zone",
+        62
+      ],
+      [
+        1,
+        "Transfer Zone",
+        "Zone B",
+        120
+      ],
+      [
+        2,
+        "Zone B",
+        "Transfer Zone",
+        62
+      ],
+      [
+        2,
+        "Transfer Zone",
+        "Zone A",
+        120
+      ]
+    ],
+    "predicted_events": [
+      [
+        1,
+        "Zone A",
+        "Transfer Zone",
+        60
+      ],
+      [
+        -1,
+        "Transfer Zone",
+        "Zone B",
+        119
+      ]
+    ]
+  },
+  "S03": {
+    "GT_tracks": 2,
+    "matched_GT_tracks": 0,
+    "matched_GT_boxes": 0,
+    "GT_boxes": 360,
+    "region_correct": 0,
+    "GT_switches": 4,
+    "predicted_switches": 0,
+    "correct_switches": 0,
+    "dwell_absolute_error_sum": 24.0,
+    "visible_dwell_absolute_error_sum": 24.0,
+    "dwell_cells": 6,
+    "ID_mapping": {},
+    "true_events": [
+      [
+        1,
+        "Zone A",
+        "Transfer Zone",
+        62
+      ],
+      [
+        1,
+        "Transfer Zone",
+        "Zone B",
+        120
+      ],
+      [
+        2,
+        "Zone B",
+        "Transfer Zone",
+        62
+      ],
+      [
+        2,
+        "Transfer Zone",
+        "Zone A",
+        120
+      ]
+    ],
+    "predicted_events": []
+  },
+  "S04": {
+    "GT_tracks": 2,
+    "matched_GT_tracks": 0,
+    "matched_GT_boxes": 0,
+    "GT_boxes": 350,
+    "region_correct": 0,
+    "GT_switches": 4,
+    "predicted_switches": 0,
+    "correct_switches": 0,
+    "dwell_absolute_error_sum": 24.0,
+    "visible_dwell_absolute_error_sum": 23.333333333333332,
+    "dwell_cells": 6,
+    "ID_mapping": {},
+    "true_events": [
+      [
+        1,
+        "Zone A",
+        "Transfer Zone",
+        62
+      ],
+      [
+        1,
+        "Transfer Zone",
+        "Zone B",
+        120
+      ],
+      [
+        2,
+        "Zone B",
+        "Transfer Zone",
+        62
+      ],
+      [
+        2,
+        "Transfer Zone",
+        "Zone A",
+        120
+      ]
+    ],
+    "predicted_events": []
+  },
+  "S05": {
+    "GT_tracks": 2,
+    "matched_GT_tracks": 1,
+    "matched_GT_boxes": 78,
+    "GT_boxes": 325,
+    "region_correct": 77,
+    "GT_switches": 4,
+    "predicted_switches": 1,
+    "correct_switches": 1,
+    "dwell_absolute_error_sum": 20.133333333333333,
+    "visible_dwell_absolute_error_sum": 17.8,
+    "dwell_cells": 6,
+    "ID_mapping": {
+      "21000001": 1
+    },
+    "true_events": [
+      [
+        1,
+        "Zone A",
+        "Transfer Zone",
+        62
+      ],
+      [
+        1,
+        "Transfer Zone",
+        "Zone B",
+        120
+      ],
+      [
+        2,
+        "Zone B",
+        "Transfer Zone",
+        62
+      ],
+      [
+        2,
+        "Transfer Zone",
+        "Zone A",
+        120
+      ]
+    ],
+    "predicted_events": [
+      [
+        1,
+        "Zone A",
+        "Transfer Zone",
+        61
+      ]
+    ]
+  },
+  "S06": {
+    "GT_tracks": 2,
+    "matched_GT_tracks": 0,
+    "matched_GT_boxes": 0,
+    "GT_boxes": 360,
+    "region_correct": 0,
+    "GT_switches": 4,
+    "predicted_switches": 0,
+    "correct_switches": 0,
+    "dwell_absolute_error_sum": 24.0,
+    "visible_dwell_absolute_error_sum": 24.0,
+    "dwell_cells": 6,
+    "ID_mapping": {},
+    "true_events": [
+      [
+        1,
+        "Zone A",
+        "Transfer Zone",
+        62
+      ],
+      [
+        1,
+        "Transfer Zone",
+        "Zone B",
+        120
+      ],
+      [
+        2,
+        "Zone B",
+        "Transfer Zone",
+        62
+      ],
+      [
+        2,
+        "Transfer Zone",
+        "Zone A",
+        120
+      ]
+    ],
+    "predicted_events": []
+  }
+}

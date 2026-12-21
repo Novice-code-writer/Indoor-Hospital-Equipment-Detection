@@ -1,0 +1,6 @@
+﻿configuration,P2,fusion,attention,area_loss
+B0-full,0,0,0,0
+P2-only,1,0,0,0
+A2,1,1,0,0
+A2+attention,1,1,1,0
+A4,1,1,1,1

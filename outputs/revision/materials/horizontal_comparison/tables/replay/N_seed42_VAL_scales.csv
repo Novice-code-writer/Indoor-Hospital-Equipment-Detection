@@ -1,0 +1,16 @@
+﻿class_id,device,scale,GT,TP,Recall25
+21,Hospital bed,Small,13,1,7.6923076923076925
+21,Hospital bed,Medium,53,24,45.283018867924525
+21,Hospital bed,Large,242,115,47.52066115702479
+2,Bedside monitor,Small,311,119,38.263665594855304
+2,Bedside monitor,Medium,162,81,50.0
+2,Bedside monitor,Large,16,7,43.75
+24,Infusion pump,Small,45,19,42.22222222222222
+24,Infusion pump,Medium,18,10,55.55555555555556
+24,Infusion pump,Large,1,1,100.0
+52,Ventilator,Small,1,0,0.0
+52,Ventilator,Medium,24,11,45.833333333333336
+52,Ventilator,Large,31,15,48.38709677419355
+55,Wheelchair,Small,3,1,33.333333333333336
+55,Wheelchair,Medium,2,1,50.0
+55,Wheelchair,Large,5,3,60.0

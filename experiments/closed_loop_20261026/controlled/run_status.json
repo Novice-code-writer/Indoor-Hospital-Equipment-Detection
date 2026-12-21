@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "finished": "2026-10-26T15:06:07.282682+08:00",
+  "frames": 1080,
+  "sequences": 6,
+  "GT_before_prediction": true,
+  "TrackEval_commit": "12c8791b303e0a0b50f753af204249e622d0281a"
+}

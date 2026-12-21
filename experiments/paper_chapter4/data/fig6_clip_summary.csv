@@ -1,0 +1,10 @@
+﻿view,clip_id,bed_tracks,bed_coverage,wheelchair_tracks,bed_longest_run,predicted_switches
+GoPro,C01_OT10_Task9,0,0.0,0,0,0
+GoPro,C02_OT11_Task15,1,0.982202447163515,0,883,0
+GoPro,C03_OT13_Task15,1,0.18131256952169078,0,163,0
+Camera2,10-1-15_2_rgb,6,1.0,0,162,26
+Camera2,10-1-9_2_rgb,5,0.98,0,117,9
+Camera2,11-1-15_2_rgb,3,0.985,0,163,14
+Camera2,11-1-9_2_rgb,3,0.24,0,36,2
+Camera2,13-1-15_2_rgb,6,1.0,0,98,32
+Camera2,13-1-9_2_rgb,1,0.885,0,177,7

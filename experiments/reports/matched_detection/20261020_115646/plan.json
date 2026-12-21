@@ -1,0 +1,200 @@
+{
+  "id": "20261020_115646",
+  "approved_at": "2026-10-20T11:56:55.105728+08:00",
+  "report_dir": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\matched_detection\\20261020_115646",
+  "run_dir": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\matched_detection\\20261020_115646",
+  "requested_order": [
+    "finish_existing_A4",
+    "B0_half_smoke",
+    "B0_half_100_epochs",
+    "B0_half_A2_A4_full_Validation",
+    "B0_half_A2_A4_full_Test",
+    "five_devices_and_three_sizes"
+  ],
+  "old_queue_snapshot": {
+    "state": "running",
+    "updated_at": "2026-10-18T13:40:08.371819+08:00",
+    "manager_pid": 18264,
+    "queue_id": "20261017_170730",
+    "active": {
+      "stage": "A4",
+      "mode": "formal",
+      "name": "A4_formal_seed42_20261017_170730",
+      "pid": 2884,
+      "stdout": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\logs\\A4_formal_seed42_20261017_170730.stdout.log",
+      "stderr": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\logs\\A4_formal_seed42_20261017_170730.stderr.log"
+    },
+    "smokes": {
+      "A2": {
+        "passed": true,
+        "report": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\ablations\\A2_smoke_confirmed_20261016_191506\\smoke_gate.json",
+        "run_dir": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\smoke\\A2_smoke_confirmed_20261016_191506"
+      },
+      "A4": {
+        "passed": true,
+        "report": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\ablations\\A4_smoke_confirmed_20261016_191506\\smoke_gate.json",
+        "run_dir": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\smoke\\A4_smoke_confirmed_20261016_191506"
+      }
+    },
+    "completed": [
+      {
+        "stage": "B0",
+        "run_dir": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\yolov8n_baseline_seed42_20261012_151800",
+        "epochs": 100,
+        "best_epoch": 90,
+        "best_sha256": "57f2be719a34bae470711039212c245913d7be6d41fdaf8ea9704f582863b3a1",
+        "evaluation_dir": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\evaluation\\B0_ablation_val_20261015_203309",
+        "training_validation": {
+          "epoch": "90",
+          "train/box_loss": "1.1762",
+          "train/cls_loss": "1.37",
+          "train/dfl_loss": "1.2237",
+          "metrics/precision(B)": "0.58813",
+          "metrics/recall(B)": "0.45197",
+          "metrics/mAP50(B)": "0.48405",
+          "metrics/mAP50-95(B)": "0.31244",
+          "val/box_loss": "1.2437",
+          "val/cls_loss": "1.4416",
+          "val/dfl_loss": "1.2476",
+          "lr/pg0": "0.00039264",
+          "lr/pg1": "0.00039264",
+          "lr/pg2": "0.00039264"
+        },
+        "report_state": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\experiments\\B0_formal_seed42_20261015_203309\\status.json"
+      },
+      {
+        "stage": "A2",
+        "run_dir": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\formal\\A2_formal_seed42_20261016_191506",
+        "epochs": 100,
+        "best_epoch": 88,
+        "best_sha256": "3ce41eee442f4c1a1a2445d34d530d1f789f9c5aac41b2fb33a8e542c5c90fe5",
+        "evaluation_dir": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\evaluation\\A2_ablation_val_20261017_170730",
+        "training_validation": {
+          "epoch": "88",
+          "train/box_loss": "1.3832",
+          "train/cls_loss": "2.0046",
+          "train/dfl_loss": "1.4662",
+          "metrics/precision(B)": "0.40399",
+          "metrics/recall(B)": "0.34846",
+          "metrics/mAP50(B)": "0.31755",
+          "metrics/mAP50-95(B)": "0.18717",
+          "val/box_loss": "1.5099",
+          "val/cls_loss": "2.1691",
+          "val/dfl_loss": "1.5464",
+          "lr/pg0": "0.00050711",
+          "lr/pg1": "0.00050711",
+          "lr/pg2": "0.00050711"
+        },
+        "report_state": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\ablations\\A2_resume_seed42_20261017_170730\\status.json"
+      }
+    ],
+    "formal_order": [
+      "B0",
+      "A2",
+      "A4"
+    ],
+    "excluded_stages": [
+      "A1",
+      "A3",
+      "C1"
+    ],
+    "required_final_model": "A4"
+  },
+  "data_inventory": {
+    "train": {
+      "images": 1546,
+      "labels": 1546,
+      "boxes": 18203
+    },
+    "valid": {
+      "images": 882,
+      "labels": 882,
+      "boxes": 10195
+    },
+    "test": {
+      "images": 442,
+      "labels": 442,
+      "boxes": 5259
+    }
+  },
+  "data_inventory_sha256": "bd5d9800d5a7609dfb8a843e99120df97f07f15886811a2d7fc3ed723e53e22d",
+  "training_config": {
+    "data": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_half_seed42\\data.yaml",
+    "epochs": 100,
+    "imgsz": 640,
+    "batch": 1,
+    "device": 0,
+    "workers": 0,
+    "seed": 42,
+    "deterministic": true,
+    "optimizer": "SGD",
+    "lr0": 0.01,
+    "lrf": 0.01,
+    "momentum": 0.937,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3.0,
+    "cos_lr": true,
+    "patience": 0,
+    "nbs": 64,
+    "amp": false,
+    "cache": false,
+    "save": true,
+    "save_period": 10,
+    "close_mosaic": 10,
+    "project": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\formal",
+    "name": "A2_formal_seed42_20261016_191506",
+    "exist_ok": false,
+    "plots": true,
+    "pretrained": true,
+    "val": true,
+    "box": 7.5,
+    "cls": 0.5,
+    "dfl": 1.5
+  },
+  "train_list_sha256": "d2ba9f416e76971c418bb51e17ce8eff02b7242d1c094c6da54a1ae5264c5814",
+  "pretrained_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "frozen_inputs": {
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\scripts\\matched_detection_worker.py": "3bf38a4f2b054d9c8282cc7966d54624cbef8f2f96ec8b136bf932696279a7be",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\scripts\\matched_detection_queue.py": "858dd44109c42c5e97cf0a383381e051a70bc49cceeb8ee3675d48575446cdac",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\scripts\\hospital_models.py": "136b49a03ede42cb1be12cb3be24525b1db88b66605e0699694e3289d9565e31",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_half_seed42\\data.yaml": "0459f747cd57f62009c3e26a919a71eb6efa58b743134b0187023567777cef52",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_half_seed42\\train.txt": "d2ba9f416e76971c418bb51e17ce8eff02b7242d1c094c6da54a1ae5264c5814",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_half_seed42\\manifest.json": "732ce724258233616f2b319e5a5302d9a561c4215c7bd68e24509b8d79f52482",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_half_seed42\\smoke.yaml": "454844fdea1638ffa98ef87a5ba65987472794ac600f0d8e0c1894a2a0b7edba",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_half_seed42\\smoke_train.txt": "b12f97d55e7e0d999db9eb2c5dfdc5e894a3e34f53deda8a22f25d25d3bebe08",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\data\\hospital58_clean\\data.yaml": "01d05a095d54b1a0e3ca04cf89b6c2cfd641b48becd7218f4dc2531ee60f41c5",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\clean\\dataset_audit.json": "2b30e28ff79e95f84e666fb83aacfcf3004ffbc416036cfbe2312192cbc80b8d",
+    "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\weights\\yolov8n.pt": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36"
+  },
+  "source_runs": {
+    "A2": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\formal\\A2_formal_seed42_20261016_191506",
+    "A4": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\runs\\ablations\\formal\\A4_formal_seed42_20261017_170730"
+  },
+  "evaluation_config": {
+    "imgsz": 640,
+    "batch": 1,
+    "workers": 0,
+    "device": 0,
+    "half": false,
+    "conf": 0.001,
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "augment": false,
+    "model_selection": "0.1*mAP50+0.9*mAP50-95 on Validation only"
+  },
+  "size_config": {
+    "confidence": 0.25,
+    "matching_iou": 0.5,
+    "matching": "Same-class confidence-descending one-to-one greedy IoU",
+    "relative_area": "GT normalized width times height, original image",
+    "bins": [
+      "<=1%",
+      "(1%,5%]",
+      ">5%"
+    ],
+    "boundary_numeric_tolerance": 1e-12,
+    "zero_support_recall": null
+  },
+  "test_policy": "All checkpoints and protocols frozen before Test. Test never selects a checkpoint or threshold.",
+  "scope": "No MOT17, tracking, homography, A1/A3/C1 or original-data modification."
+}

@@ -1,0 +1,19 @@
+﻿model,split,class_id,category,size_group,GT,TP,FN,recall_conf025_iou050
+A4,test,21,Hospital bed,<=1%,7,1,6,0.14285714285714285
+A4,test,21,Hospital bed,"(1%,5%]",26,7,19,0.2692307692307692
+A4,test,21,Hospital bed,>5%,134,110,24,0.8208955223880597
+A4,test,2,Bedside monitor,<=1%,154,117,37,0.7597402597402597
+A4,test,2,Bedside monitor,"(1%,5%]",85,64,21,0.7529411764705882
+A4,test,2,Bedside monitor,>5%,20,11,9,0.55
+A4,test,24,Infusion pump,<=1%,20,11,9,0.55
+A4,test,24,Infusion pump,"(1%,5%]",13,9,4,0.6923076923076923
+A4,test,24,Infusion pump,>5%,2,0,2,0.0
+A4,test,52,Ventilator,<=1%,2,0,2,0.0
+A4,test,52,Ventilator,"(1%,5%]",13,3,10,0.23076923076923078
+A4,test,52,Ventilator,>5%,25,3,22,0.12
+A4,test,55,Wheelchair,<=1%,0,0,0,
+A4,test,55,Wheelchair,"(1%,5%]",1,0,1,0.0
+A4,test,55,Wheelchair,>5%,2,0,2,0.0
+A4,test,pooled,Five devices pooled,<=1%,183,129,54,0.7049180327868853
+A4,test,pooled,Five devices pooled,"(1%,5%]",138,83,55,0.6014492753623188
+A4,test,pooled,Five devices pooled,>5%,183,124,59,0.6775956284153005

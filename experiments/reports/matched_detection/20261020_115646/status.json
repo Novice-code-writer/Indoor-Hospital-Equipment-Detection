@@ -1,0 +1,21 @@
+{
+  "state": "completed",
+  "updated_at": "2026-10-21T14:03:05.529858+08:00",
+  "manager_pid": 23540,
+  "queue_id": "20261020_115646",
+  "plan": "D:\\工作\\资料详情\\南昌涌力\\2026-10\\ZY-二类单-基于改进YOLOv8的医院室内设备检测与实时资产定位追踪\\3.实验\\reports\\matched_detection\\20261020_115646\\plan.json",
+  "active": null,
+  "completed": [
+    "existing_A4_100_epochs",
+    "smoke",
+    "train",
+    "evaluate_B0_half_val",
+    "evaluate_A2_val",
+    "evaluate_A4_val",
+    "evaluate_B0_half_test",
+    "evaluate_A2_test",
+    "evaluate_A4_test",
+    "derive"
+  ],
+  "note": "Matched training, full Validation, full Test and five-device/size evaluations completed."
+}

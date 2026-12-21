@@ -1,0 +1,4 @@
+﻿variant,parameter_count,epochs,paired_runs,area_gain,classification_fraction,gamma,training_rule,gradient_epochs
+U,65,100,5,0,0.5,2,BCE + coordinate Smooth L1,10;50;100
+A,65,100,5,1,0.5,2,BCE + coordinate Smooth L1,10;50;100
+AD,65,100,5,1,0.5,2,BCE + coordinate Smooth L1,10;50;100
